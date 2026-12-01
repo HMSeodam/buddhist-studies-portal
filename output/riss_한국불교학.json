@@ -4,7 +4,7 @@
     "category": "불교학",
     "impact_factor": 0.85,
     "control_no": "cb236634237a7a74",
-    "last_updated": "2026-09-26"
+    "last_updated": "2026-12-01"
   },
   "articles": [
     {
@@ -60022,6 +60022,701 @@
         "KCI"
       ],
       "riss_id": "3862f412986185f37ecd42904f0c5d65"
+    },
+    {
+      "article_id": "ART003409996",
+      "id": "ART003409996",
+      "kci_id": "ART003409996",
+      "title_kr": "『법집별행록절요병입사기』에 나타난 수행자의 병통과 선오후수",
+      "title_en": "The Maladies of Buddhist Practitioners and Enlightenment-Driven Practice (先悟後修) in the Beopjipbyeolhaengnok Jeoryo Byeongip Sagi",
+      "authors": [
+        {
+          "name": "김수정",
+          "affiliation": "중앙승가대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "목우자 지눌의 『법집별행록절요병입사기』는 저술의 목적이 ‘관행(觀行)의 귀감’에 있음을 서언에서부터 분명하게 밝히고 있다. 이는 수행자가 실제 수행 과정에서 직면하는 문제를 해결하기 위한 실천적 지침서임을 의미한다.\n본고는 지눌이 저술 전체에 걸쳐 분석한 수행 과정의 다양한 병통을 검토하여, 그것들이 결국 근본 마음에 대한 믿음의 결핍[不信]에서 비롯된 퇴굴심(退屈心)과 닦음의 부재[不修]에서 비롯된 아만심(我慢心)이라는 두 극단으로 귀결됨을 밝힌다.\n지눌은 이러한 문제들에 대한 근본적인 해결 방안으로 ‘선오후수(先悟後修)’를 제안한다. 이는 돈오를 통해 자기 마음이 본래 부처와 다르지 않음을 확신하기 때문에 퇴굴심을 내지 않고[不自屈], 동시에 자신의 현재 행동이 아직 부처님의 과덕(果德)과 일치하지 않음을 직시하고 지속적으로 닦아나가기 때문에 아만심을 낼 수 없도록[不自高] 하기 때문이다.\n여기서 돈오는 근원으로 회귀함으로써 수행의 기준을 세우는 것이며, 점수는 그 근원을 계속해서 유지함으로써 수행을 심화시켜 나가는 과정이다. 이러한 전개는 반조(返照)와 결택(決擇)이라는 수행 방식을 통해 구체화된다. 이를 통해 선오후수가 단순히 오(悟)와 수(修)의 시간적 선후를 설명하는 개념이 아니라, 수행의 성립과 지속을 가능하게 하는 구조적 근본 원리임을 규명하고자 한다.",
+      "abstract_en": "In the preface to the Beopjipbyeolhaengnok Jeoryo Byeongip Sagi (法集別行錄節要幷入私記), Jinul (知訥, 1158-1210) explicitly states that the purpose of the work is to serve as a “guide for contemplative practice”. This indicates that the text was intended as a practical manual for resolving the difficulties that practitioners encounter in the actual course of Buddhist cultivation.\nThis study examines the various maladies that Jinul analyzes throughout the text and shows that they ultimately converge into two opposing extremes: discouragement (退屈心), which arises from a lack of faith (不信) in one’s fundamental mind, and arrogance (我慢心), which results from the absence of continued cultivation (不修).\nAs the fundamental solution to these problems, Jinul proposes Enlightenment-Driven Practice. Through sudden awakening, practitioners realize that their own mind is originally no different from the Buddha’s mind, thereby avoiding discouragement and self-abasement (不自屈). At the same time, they recognize that their present conduct has not yet fully embodied the Buddha’s virtues and continue their cultivation, thereby avoiding arrogance and self-exaltation (不自高).\nWithin this framework, sudden awakening establishes the criterion for practice by returning to the fundamental source, while gradual cultivation deepens practice through the continual preservation of that original ground. This process is concretized through the methods of Banjo (返照, reflective illumination) and Gyeoltaek (決擇, discernment). Accordingly, this study argues that Enlightenment-Driven Practice should be understood not merely as the temporal sequence of awakening followed by cultivation, but as the fundamental structural principle that governs the establishment, continuity, and deepening of Buddhist practice.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "9",
+      "end_page": "40",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003409996",
+      "keywords_kr": [
+        "지눌",
+        "법집별행록절요병입사기",
+        "선오후수",
+        "수행 병통",
+        "수행 원리",
+        "Enlightenment-Driven Practice (先悟後修)"
+      ],
+      "keywords_en": [
+        "Jinul",
+        "Beopjipbyeolhaengnok Jeoryo Byeongip Sagi",
+        "Maladies of Practice",
+        "Principles of Practice"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410007",
+      "id": "ART003410007",
+      "kci_id": "ART003410007",
+      "title_kr": "백파 긍선 『禪要記』의 삼종선 수행론에 나타난 수증계위와 법통 계승의 구조",
+      "title_en": "The Structure of the Stages of Practice and Realization and Dharma-Lineage Transmission in Baekpa Geungseon’s Theory of the Three Types of Seon in the Seonyogi (禪要記)",
+      "authors": [
+        {
+          "name": "엄미경",
+          "affiliation": "동국대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 논문은 백파 긍선(白坡亘璇, 1767–1852)의 『禪要記』에 나타난 삼종선(三種禪)의 수행론적 의미를 고봉 원묘(高峰原妙)의 간화선 수행론에 대한 해석과 재구성이라는 관점에서 고찰하였다. 기존 연구에서 백파의 삼종선은 주로 선법의 분류체계나 조선 후기 선종의 사상적 논쟁이라는 맥락에서 다루어졌다. 이에 본 연구는 고봉의 『禪要』와 백파의 『禪要記』를 비교‧분석하여 삼종선에 나타난 수행의 심화 과정과 그 의미를 살펴보았다.\n특히 『禪要』의 ‘만인고산(萬仞高山)’ 비유에 대한 백파의 주석을 분석하였다. 백파는 ‘등(登)’, ‘일보일보(一步一步)’, ‘장구지정(將搆至頂)’, ‘수보(數步)’, ‘좌예우예(左睚右睚)’ 등을 삼종선의 수행 국면에 배대하였다. 이에 따라 의리선은 선리와 화두에 대한 이해를 바탕으로 수행에 진입하는 국면, 여래선은 화두 참구를 통해 본래면목을 체득하는 국면, 조사선은 향상(向上)을 거쳐 기(機)와 용(用)이 자유롭게 발현되는 국면으로 해석된다. 이는 삼종선이 이해와 참구에서 깨달음과 자유로운 작용으로 심화되는 연속적 수행구조임을 보여준다.\n이러한 수행구조에서 수증계위와 수행차제는 상호 연관된다. 여래선의 돈오(頓悟)는 수행의 종결이 아니라 보임(保任)과 향상 수행을 통해 조사선의 자유로운 기용으로 나아가는 기반이 된다. 따라서 돈오점수(頓悟漸修)와 돈오돈수(頓悟頓修)는 여래선의 체득과 조사선의 작용이라는 수행의 서로 다른 측면에서 이해할 수 있다.\n나아가 삼종선의 수증계위는 법통 계승의 문제와도 연결된다. 백파는 고봉의 여래선 성취를 설암의 법을 이을 수 있는 근거로 제시하고, 조사선까지 투득하여 살활(殺活)을 구족하는 과정을 통해 깨달음의 자유로운 작용을 부각하였다. 또한 방거사가 석두 희천(石頭希遷)에게서 여래선을 깨닫고 마조 도일(馬祖道一)에게서 조사선을 얻은 사례를 통해 깨달음의 체득과 수행의 심화가 법의 계승과 맺는 관계를 설명하였다.\n결국 백파의 삼종선론은 수증계위와 수행차제, 깨달음 이후의 보임과 향상, 법통 계승을 하나의 연속적 구조 속에서 해석한 수행론이다. 이는 조선 후기 간화선 수행에서 깨달음 이후의 수행과 삼종선의 구조적 의미를 이해하는 데 중요한 의의를 지닌다.",
+      "abstract_en": "This study examines the practical significance of the Three Types of Seon (三種禪) presented in Baekpa Geungseon’s (白坡亘璇, 1767–1852) Seonyogi (禪要記), focusing on how he interpreted and reconstructed Gāofēng Yuánmiào’s (高峰原妙) theory of Ganhwa Seon practice. Previous studies have primarily approached Baekpa’s Three Types of Seon as a classification of Seon methods or in the context of ideological debates within late Joseon Seon Buddhism. Accordingly, this study compares and analyzes Gāofēng’s Seonyo (禪要) and Baekpa’s Seonyogi to elucidate the progressive deepening of practice reflected in the Three Types of Seon and its significance.\nParticular attention is given to Baekpa’s commentary on the metaphor of the “Ten-Thousand-Fathom High Mountain” (萬仞高山) in Seonyo. Baekpa correlates expressions such as “ascending” (登), “step by step” (一步一步), “approaching the summit” (將搆至頂), “a few more steps” (數步), and “looking left and right” (左睚右睚) with the respective stages of practice in the Three Types of Seon. Accordingly, Uiri Seon (義理禪) refers to entering practice through an understanding of Seon principles and hwadu; Yeorae Seon (如來禪) denotes realizing one’s original nature through hwadu inquiry; and Patriarchal Seon (祖師禪) signifies the free functioning of potential and activity (機用) through further advancement beyond realization. This interpretation demonstrates that the Three Types of Seon constitute a continuous structure of practice that deepens from understanding and inquiry to realization and its free expression.\nWithin this structure, stages of realization (修證階位) and the progression of practice (修行次第) are interconnected. The sudden awakening (頓悟) of Yeorae Seon does not mark the completion of practice; rather, it provides the foundation for advancing toward the free functioning of Patriarchal Seon through the cultivation of realization (保任) and further advancement (向上). From this perspective, sudden awakening followed by gradual cultivation (頓悟漸修) and sudden awakening with sudden cultivation (頓悟頓修) can be understood as addressing different aspects of practice: the realization of Yeorae Seon and the functioning of Patriarchal Seon.\nFurthermore, the stages of realization within the Three Types of Seon are related to the transmission of the Dharma lineage (法統). Baekpa presents Gobeong’s realization of Yeorae Seon as a basis for succeeding to Xueyan’s Dharma lineage, while emphasizing the free expression of realization through the attainment of Patriarchal Seon and the integration of the functions of killing and reviving (殺活). He also discusses the relationship between realization, the deepening of practice, and Dharma transmission through the example of Pang Jushi, who realized Yeorae Seon under Shitou Xiqian (石頭希遷) and subsequently attained Patriarchal Seon under Mazu Daoyi (馬祖道一).\nIn conclusion, Baekpa’s theory of the Three Types of Seon is not merely a classification of Seon methods but a theory of practice that interprets stages of realization, the progression of practice, post-awakening cultivation and further advancement, and Dharma transmission as an integrated and continuous structure. This interpretation is significant for understanding post-awakening practice and the structural meaning of the Three Types of Seon in the context of late Joseon Ganhwa Seon.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "41",
+      "end_page": "80",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410007",
+      "keywords_kr": [
+        "백파 긍선 『禪要記』",
+        "고봉 원묘 『禪要』",
+        "삼종선과 수증계위",
+        "간화선 수행차제와 조사선",
+        "법통 계승",
+        "Baekpa Geungseon’s Seonyogi (禪要記)",
+        "Gaofeng Yuanmiao’s Seonyo (禪要)",
+        "Three Types of Seon (三種禪) and Stages of Realization (修證階位)",
+        "Ganhwa Seon (看話禪) Practice (修行次第) and Patriarchal Seon (祖師禪)",
+        "Dharma Lineage Transmission (法統繼承)"
+      ],
+      "keywords_en": [],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410035",
+      "id": "ART003410035",
+      "kci_id": "ART003410035",
+      "title_kr": "통일신라 이불병좌상의 도상적 성격 재검토",
+      "title_en": "A Reconsideration of the Iconographic Character of Two Buddhas Seated Side by Side in Unified Silla",
+      "authors": [
+        {
+          "name": "장주영",
+          "affiliation": "동국대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "동아시아 불교미술에서 이불병좌상은 일반적으로 『법화경』 「견보탑품」에 근거하여 과거불인 다보불과 현재불인 석가불의 서사를 시각화한 도상으로 이해됐다. 그러나 현존하는 중국과 한국의 이불병좌상을 검토하면 두 불상의 수인과 착의 및 좌법 등이 다양하여, 모든 사례를 석가‧다보의 관계로 설명하기에는 한계가 있다. 이에 본 연구에서는 북연에서 당대에 이르는 기년명 이불병좌상을 대상으로 명문에 나타난 조상명과 도상적 특징을 비교하여, 이불병좌상의 형식을 반드시 석가‧다보 도상으로만 이해하여야 하는지 검토하였다. 또한 초기 이불병좌상에서 반복적으로 나타나는 선정인과 착의는 초기 불교 조각에서 이미 형성되어 있던 불좌상의 조형적 전통이 반복‧재구성되었을 가능성도 함께 검토하였다.\n이러한 검토를 바탕으로 경주 황룡사지와 전(傳)청송 대전사 출토 이불병좌상을 당시 중국에서 전개된 다양한 형식의 이불 도상의 수용과 지역적 변용이라는 보다 넓은 맥락 속에서 이해할 필요가 있음을 확인하였다.\n본 연구는 통일신라 이불병좌상에 새로운 존격을 부여하는데 목적이 있는 것이 아닌 『법화경』 서사에 근거한 해석의 한계를 검토하고 새로운 도상적 해석의 가능성을 확장하는 데 의의가 있다. 이를 통해 통일신라 이불병좌상과 『법화경』의 관련 가능성은 열어 두되, 병좌 형식이나 두 상의 조형적 동일성만으로 존격을 확정하기는 어렵다는 점을 제시한다. 아울러 기존의 불상 조형 전통과 동아시아 이불 도상의 다양성 및 지역적 변용을 함께 고려할 필요가 있음을 밝힌다.",
+      "abstract_en": "In East Asian Buddhist art, images of two Buddhas seated side by side have generally been understood as visual representations of the narrative of Śākyamuni and Prabhūtaratna (Many Treasures) described in the “Chapter on Seeing the Jeweled Stupa” of the Lotus Sutra. However, extant examples from China and Korea exhibit considerable variation in mudrā, drapery, posture, and other iconographic features, making it difficult to explain all such images solely in terms of the relationship between Śākyamuni and Prabhūtaratna.\nThis study examines dated images of two Buddhas or paired Buddhas produced from the Northern Yan through the Tang dynasty by comparing the names recorded in inscriptions with their iconographic characteristics. The purpose is to reconsider whether the format of two Buddhas seated side by side should necessarily be interpreted exclusively as an image of Śākyamuni and Prabhūtaratna. The study also considers the possibility that the identical meditation mudrā and drapery repeatedly found in early paired-Buddha images resulted from the repetition and reconfiguration of pre-existing sculptural conventions for seated Buddhas.\nBased on this analysis, the images of two Buddhas seated side by side excavated from the Hwangnyongsa Temple site in Gyeongju and Daejeonsa Temple in Cheongsong are reconsidered. Rather than identifying them a priori as Śākyamuni and Prabhūtaratna, this study argues that they should be understood within a broader context that includes the development of diverse paired-Buddha images in China and their regional adaptation in Unified Silla.\nThis study does not seek to establish a new and definitive identification of the two figures, but to examine the limitations of interpreting the Unified Silla examples exclusively through the narrative of the Lotus Sutra. While leaving open their possible association with the sutra, it argues that neither the side-by-side arrangement nor the formal similarity of the two figures is sufficient to determine their identities. It therefore emphasizes the need to consider established sculptural conventions, the diversity of paired-Buddha images in East Asia, and regional adaptations.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "81",
+      "end_page": "118",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410035",
+      "keywords_kr": [
+        "Śākyamuni and Prabhūtaratna",
+        "통일신라",
+        "이불병좌상",
+        "석가‧다보",
+        "견보탑품",
+        "동형이불"
+      ],
+      "keywords_en": [
+        "Unified Silla",
+        "Two Buddhas Seated Side by Side",
+        "Lotus Sutra",
+        "Homogeneous Two-Buddha Images"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410041",
+      "id": "ART003410041",
+      "kci_id": "ART003410041",
+      "title_kr": "부석사 금동관음보살좌상 사건을 통해 본 사찰의 법적 주체성",
+      "title_en": "Legal Subjectivity of Buddhist Temples Examined through the Case of the Gilt-Bronze Seated Avalokiteśvara Bodhisattva of Buseoksa Temple",
+      "authors": [
+        {
+          "name": "이진영",
+          "affiliation": "동국대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 연구는 대한불교조계종서산부석사 금동관음보살좌상 사건을 중심으로, 현대 법체계에서 사찰의 법적 주체성이 어떠한 방식으로 이해되고 있는지를 살펴보는 데 목적이 있다. 2023년 대법원에서 선고된 이 사건은 고려서주부석사에서 제작‧봉안된 금동관음보살좌상이 일본으로 반출되었다가 국내로 반입되면서, 현재의 대한불교조계종서산부석사가 그 소유권을 주장하면서 시작되었다. 이 과정에서 법원은 불상의 제작 및 봉안 경위뿐만 아니라, 1330년경 존재했던 서주부석사와 현재의 서산 부석사가 동일한 권리주체인지 여부를 중요한 판단의 대상으로 삼았다.\n불교의 관점에서 사찰은 단순한 건물이나 재산의 집합체가 아니라 불교의 가르침을 바탕으로 수행과 의례가 이루어지고 승려와 신도가 함께 종교적 활동을 지속하는 공간이자 공동체이다. 따라서 사찰의 역사적 존속과 그에 따른 동일성‧연속성은 사찰의 성격을 이해하는 데 중요한 요소가 된다. 그러나 법적 분쟁에서는 이러한 역사적‧종교적 연속성이 그 자체로 현재 사찰의 권리주체성을 인정하는 근거가 되지는 않는다. 부석사 사건은 이러한 차이를 구체적으로 보여주는 사례이다.\n결국 본 연구는 부석사 금동관음보살좌상 사건의 판결 과정을 통해 사찰의 역사적 동일성과 법적 권리주체성 사이에 존재하는 간극을 확인하고자 한다. 특히 과거의 사찰이 현재까지 종교적‧역사적으로 이어지고 있더라도, 법적으로 자신의 권리를 주장하기 위해서는 별도의 권리주체성이 인정되어야 한다는 점에서 사찰의 법적 지위에 관한 문제를 검토할 필요가 있음을 제시하고자 했다.",
+      "abstract_en": "This study examines how the legal subjectivity of Buddhist temples is understood within the modern legal system, focusing on the case of the gilt-bronze seated Avalokiteśvara Bodhisattva of Buseoksa Temple under the Jogye Order of Korean Buddhism. The case, decided by the Supreme Court of Korea in 2023, arose when the statue, made and enshrined at Buseoksa Temple in Seozu during the Goryeo period, was taken to Japan and subsequently brought into Korea. The present-day Buseoksa Temple in Seosan claimed ownership of the statue. In the proceedings, the courts considered not only the circumstances of the statue’s production and enshrinement but also whether the historical Buseoksa Temple in Seozu and the present-day Buseoksa Temple in Seosan could be regarded as the same legal subject.\nFrom a Buddhist perspective, a temple is not merely a building or an aggregate of property, but a religious space and community in which Buddhist teachings are practiced, rituals are performed, and monks and lay followers engage in religious activities. Thus, the historical existence and continuity of a temple are important to understanding its nature. In legal disputes, however, such historical and religious continuity does not by itself establish the legal subjectivity of a present-day temple. The Buseoksa case illustrates this distinction.\nThis study examines the gap between the historical identity of a temple and its legal subjectivity through the Buseoksa case. Even when a historical temple has continued in religious and historical terms, separate recognition of its legal subjectivity may be required for it to assert its rights under the modern legal system. The case therefore highlights the need to examine the legal status of Buddhist temples and the relationship between their historical continuity and legal subjectivity.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "119",
+      "end_page": "148",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410041",
+      "keywords_kr": [
+        "부석사",
+        "금동관음보살좌상",
+        "사찰",
+        "법적 주체성",
+        "권리능력",
+        "Gilt-Bronze Seated Avalokiteśvara Bodhisattva"
+      ],
+      "keywords_en": [
+        "Buseoksa Temple",
+        "BuddhistTemple",
+        "Legal Subjectivity",
+        "Legal Capacity"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410046",
+      "id": "ART003410046",
+      "kci_id": "ART003410046",
+      "title_kr": "배제에서 분화로 - 불교정화운동(1954-1962)의 배타적 정통화와 승가상의 재구성 -",
+      "title_en": "From Exclusion to Differentiation - Exclusionary Orthodoxization in the Buddhist Purification Movement (1954-1962) and the Reconstruction of the Sangha Ideal -",
+      "authors": [
+        {
+          "name": "임상락",
+          "affiliation": "경희대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 논문은 불교정화운동(1954-1962)을 성패의 도덕 서사에서 떼어 내어, 오늘의 한국불교 승가상(僧伽像)을 주조한 ‘배타적 정통화’의 과정으로 다시 읽는다. 정화운동은 ‘왜색 청산’의 서사 아래 독신 비구만을 승려로 인정하는 자격의 이분법을 종헌에 세웠고, 그 궤도 위에서 ‘청정 비구 = 수좌 = 간화선’의 등식이 이후 반세기에 걸쳐 정통의 모델로 굳어졌다. 종헌 제3조가 경전 연구와 염불을 제한하지 않는데도 의례승과 교학승, 재가 교역의 자리는 서열과 자격 요건의 운영에서 주변으로 밀려났다(‘명문상 통합주의, 운영상 종파주의’). 다만 정통성의 독점이 종권의 독점은 아니어서, 상징의 권위와 종무의 실권이 한곳에 있지 않았다는 점도 함께 살핀다. 본고는 정화 당대의 내부 대안인 만암 송종헌의 정법중‧호법중 공존론과 고불총림(1948)을 ‘가지 않은 길’로 복원하고, 니까야와 율장, 지눌의 청규에 대한 한 해석, 1912년 월정사의 직능 병존을 전거로 삼아, 수행‧교학‧의례의 세 출가 직능과 재가 교역이 각기 교육과 품계를 갖는 다원적 승가상을 시론으로 제안한다. 이 제안은 독신계의 완화가 아니며, 대처승의 신분 문제보다 직능의 주변화에 답하려는 것이다. 비구니의 배제는 별도의 과제로 남긴다. 20년의 반동과 내분을 치른 유일 모델이 오늘의 출가자 급감 앞에서 더 취약하리라는 점은 교단 간 비교로 검증해야 할 가설로 둔다.",
+      "abstract_en": "This article rereads the Buddhist Purification Movement (1954-1962), apart from moral narratives of success or failure, as a process of exclusionary orthodoxization that shaped the dominant image of the sangha in contemporary Korean Buddhism. Under the banner of eradicating “Japanese-style” (waesaek) Buddhism, the movement wrote into its constitution a binary that recognized only celibate monks as clergy. On that basis a triple equation—pure celibate monk = meditation monk = Kanhwa Sŏn—hardened over the following half century into the orthodox model. Ritual specialists, doctrinal scholars, and lay ministry were not excluded by the Chogye Order’s constitution, whose Article 3 leaves scriptural study and chanting unrestricted; they were marginalized in practice, through rank and eligibility requirements. Yet the monopoly of legitimacy was not a monopoly of power: symbolic authority and administrative control lay in different hands. The article recovers a road not taken, Man’am Song Chonghŏn’s coexistence of the Chŏngbŏpchung (monks of complete precepts) and the Hobŏpchung (dharma-protecting clergy) in his Kobul Ch’ongnim (1948). Drawing on the Nikāyas and the Vinaya, a reading of Chinul’s monastic rule, and Takahashi Tōru’s 1912 record of four vocations at Wŏljŏngsa, it tentatively proposes three monastic divisions—meditation, doctrinal scholarship, and ritual—and a lay ministry, each with its own training and ranks. Celibacy remains the requirement of the monastic divisions; the proposal addresses the marginalization of functions rather than the status of married clergy, and leaves the exclusion of nuns for separate study. Whether a single-model sangha, having paid for two decades of backlash and internal strife, is more vulnerable to the present collapse in ordinations remains a hypothesis to be tested by comparison across orders.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "149",
+      "end_page": "180",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410046",
+      "keywords_kr": [
+        "Man’am",
+        "불교정화운동",
+        "배타적 정통화",
+        "만암",
+        "승가상",
+        "직능 분화"
+      ],
+      "keywords_en": [
+        "Buddhist Purification Movement",
+        "exclusionary orthodoxization",
+        "sangha ideal",
+        "functional differentiation"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410053",
+      "id": "ART003410053",
+      "kci_id": "ART003410053",
+      "title_kr": "사띠의 동태적 작동 구조 - pajānāti, sikkhati, anupassanā의 기능적 관계를 중심으로 -",
+      "title_en": "The Dynamic Operational Structure of Sati - Functional Relations among Pajānāti, Sikkhati, and Anupassanā -",
+      "authors": [
+        {
+          "name": "하대용",
+          "affiliation": "동방문화대학원대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 논문은 니까야 정형구의 술어 기능 분석을 통해 사띠(sati)의 동태적 작동 구조를 살핀다. 본 연구는 사띠를 세 층위에서 다루는 연구의 세 번째로, 사띠의 기능 구조를 ‘해탈 지향적 준거틀의 현전’으로 규명한 선행연구(하대용(2026f))를 전제로 그 전개 양상에 주목한다. 기존 연구가 사띠를 기억‧주의‧알아차림 등 ‘무엇인가’의 차원에서 규정했다면, 본 연구는 사띠가 빠자나띠(pajānāti)‧식카띠(sikkhati)‧아누빳사나(anupassanā)와 결합하여 수행 활동을 ‘어떻게’ 가능하게 하는가를 묻는다.\n본 논문은 사띠를 관찰 행위 자체라기보다 대상과 수행 준거에서 이탈하지 않게 하는 기능적 안정성으로 기술할 것을 제안한다. 그 핵심인 ‘부동(不動)’은 매 찰나 준거를 놓치지 않는 사띠의 작용을, 기능적 안정성은 그 작용이 확립‧지속된 결과를 가리킨다. 이 층위에서 빠자나띠(현재 양태의 식별)‧식카띠(아직 성립하지 않은 양태의 의도적 훈련)‧아누빳사나(준거틀 아래의 지속적 관찰)가 구별되면서 협응한다. 동사 선택은 시제나 대상만으로 정해지지 않으며, 성취 상태와 서술 국면이 관여할 가능성이 있다. 이 원리는 SN 47.20의 기름 항아리 비유를 통해 일상 행위로도 확장될 수 있다.\n본 연구의 의의는, 동일한 술어 분포를 문헌 성립사적 이질성으로만 읽지 않고, 사띠를 조건 층위에 세 활동을 활동 층위에 배치하는 공시적 작동 모형이 경전 내부의 평행 정형구 대조만으로 성립함을 논증한 데 있다. 이 구분은 사띠를 아누빳사나와 동일시하면서 동시에 그 조건으로도 규정해 온 기존 서술의 긴장을 조정한다.",
+      "abstract_en": "This paper analyses the dynamic operational structure of sati through a predicate-function analysis of Nikāya pericopes. The third in a series, it presupposes the author’s prior study (Ha, 2026f), which characterised sati’s functional structure as making present a liberation-oriented frame of reference. Rather than asking what sati is, it asks how sati enables the activities denoted by pajānāti, sikkhati, and anupassanā.\nSati emerges not as an observational act but as a functional stability that prevents deviation from the object and the frame of practice. Its core, “immovability” (不動), names the moment-to-moment operation of not losing the frame, while functional stability names the result of that operation once established and sustained. Upon this condition, pajānāti denotes the immediate, non-discursive discernment of an object’s present mode; sikkhati denotes deliberate training in a practice-mode not yet stably established; and anupassanā denotes sustained observation within a given frame. They are distinct yet coordinated, not a strict linear sequence.\nVerb selection cannot be explained by object type or tense alone: SN 54.11 narrates all sixteen steps of MN 118’s future-tense formula with pajānāmi. The practitioner’s degree of mastery and the phase of narration may also be relevant. The same principle can be extended into everyday action through the oil-bowl simile of SN 47.20.\nRather than reading this verb distribution only as an index of textual heterogeneity, this study argues that a synchronic operational model — placing sati at the level of condition and the three activities at the level of coordinated operation upon it — can be established from intra-canonical comparison of parallel pericopes alone. This distinction of levels eases the tension in accounts that identify sati with anupassanā while also treating it as that activity’s condition. The two readings address different levels and remain compatible.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "183",
+      "end_page": "216",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410053",
+      "keywords_kr": [
+        "pajānāti",
+        "anupassanā",
+        "사띠(sati)",
+        "빠자나띠(pajānāti)",
+        "식카띠(sikkhati)",
+        "아누빳사나(anupassanā)",
+        "부동(不動)"
+      ],
+      "keywords_en": [
+        "sati",
+        "sikkhati",
+        "functional stability"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410056",
+      "id": "ART003410056",
+      "kci_id": "ART003410056",
+      "title_kr": "『천태소지관』의 조화(調和)에 나타난 지관 수행의 구조",
+      "title_en": "The Structure of Śamatha-Vipaśyanā Practice in the Harmonization(調和) of the Tiantai Xiaozhiguan",
+      "authors": [
+        {
+          "name": "강기선",
+          "affiliation": "동국대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 연구는 『천태소지관』(天台小止觀) 제4 조화(調和)에 나타난 오사조화(五事調和)를 중심으로 각 요소의 수행적 의미와 상호관계를 분석하고, 조화가 실제 지관(止觀) 수행으로 어떻게 이어지는지를 밝히는 데 목적이 있다. 오사조화는 조식(調食)‧조면(調眠)‧조신(調身)‧조식(調息)‧조심(調心)으로 구성된다. 이 가운데 음식과 수면의 조절은 좌선을 위한 생활적‧신체적 기반을 마련하고, 몸‧호흡‧마음의 조절은 실제 좌선에서 상호연관되어 작용한다. 특히 지의(智顗)가 조신‧조식‧조심을 함께 운용해야 한다[此三應合用]고 한 것은 신(身)‧식(息)‧심(心)이 각각 독립적으로 조절되는 것이 아니라 서로 영향을 주고받으며 함께 조절되어야 함을 보여준다. 따라서 오사조화는 다섯 가지 수행법의 단순한 병렬적 배열이라기보다 생활적‧신체적 조건의 조절에서 신‧식‧심의 상호조절로 이어지는 수행의 연속성을 형성한다고 할 수 있다.\n이러한 신‧식‧심의 상호조절은 입(入)‧주(住)‧출(出)의 과정에서 서로 다른 방식으로 전개된다. 입에서는 상대적으로 거친 몸에서 호흡을 거쳐 미세하고 고요한 마음으로 나아가는 종추입세(從麁入細)의 방향으로 조절이 이루어진다. 주에서는 정해진 선후 없이[無前後] 조절이 필요한 요소를 그때그때 적절하게 조절함으로써 신‧식‧심이 서로 어긋나지 않는 화융불이(和融不二)의 상태를 이루도록 한다. 여기서 화융불이는 신‧식‧심이 서로 어긋나거나 방해하지 않고 조화롭게 작용하는 수행적 상태를 의미한다. 출에서는 이와 반대로 미세한 상태에서 호흡과 몸을 조절하여 일상적인 상태로 돌아가는 종세출추(從細出麁)의 방향으로 전환된다. 따라서 조화는 고정된 상태라기보다 수행의 과정과 수행자의 상태에 따라 지속적으로 이루어지는 동적인 조절과정으로 이해할 수 있다.\n또한 『천태소지관』(天台小止觀)에서 조화(調和)와 정수(正修)는 수행체계상 구별되지만 기능적으로 단절되어 있지 않다. 제4 조화에서 신체적‧심리적 조건을 조절하고 제5 방편(方便)을 거쳐 제6 정수에서 실제 지관 수행으로 나아간다는 점에서 조화와 정수는 수행체계상 연결된다. 특히 좌중수지관(坐中修止觀)에서는 신‧식‧심의 조절이 좌선 수행에 적합한 조건을 유지하는 데 관계하며, 역연대경수지관(歷緣對境修止觀)에서는 일상의 여러 상황에서 마음의 상태를 살피고 조절한다는 점에서 조심(調心)의 수행적 기능과 연결된다. 『마하지관』(摩訶止觀)과 『석선바라밀차제법문』(釋禪波羅蜜次第法門)의 관련 내용을 비교하면, 방편과 실제 수행의 관계가 단순한 시간적 선후만으로 구분되지 않음을 확인할 수 있다. 다만 세 문헌은 방편과 실제 수행의 관계를 설명하는 방식에서 차이를 보인다. 따라서 조화는 체계상 정수에 앞선 방편적 위치에 있으면서도, 기능상 실제 지관 수행이 가능하도록 조건을 형성하고 수행 과정에서 필요한 심신의 상태를 유지‧조정하는 역할을 한다고 할 수 있다. 이러한 점에서 『천태소지관』의 오사조화는 일상생활의 조절에서 좌선의 신‧식‧심의 상호조절로, 다시 정수지관(正修止觀)의 실제 수행으로 이어지는 수행의 연속성을 보여주는 구조로 이해할 수 있다.",
+      "abstract_en": "This study examines the five factors of harmonization (五事調和) presented in the fourth section, “Harmonization” (調和), of the Tiantai Xiaozhiguan (天台小止觀), with the aim of analyzing their practical significance and interrelationship and clarifying how harmonization leads to the actual practice of śamatha-vipaśyanā (止觀). The five factors consist of the regulation of food (調食), sleep (調眠), body (調身), breath (調息), and mind (調心). Among these, the regulation of food and sleep establishes the everyday and physical conditions necessary for seated meditation, while the regulation of body, breath, and mind functions interdependently in the actual practice of meditation. Zhiyi’s (智顗) statement that body, breath, and mind “should be regulated together” (此三應合用) indicates that these three are not regulated independently but mutually affect one another and must be regulated together. Thus, the five factors of harmonization do not constitute a simple parallel arrangement of five separate practices; rather, they form a practical continuum extending from the regulation of everyday and physical conditions to the mutual regulation of body, breath, and mind.\nThis mutual regulation of body, breath, and mind unfolds differently through the three phases of entering (入), abiding (住), and emerging (出) from meditation. In the phase of entering, regulation proceeds “from the coarse to the subtle” (從麁入細), moving from the relatively coarse body through the breath toward the subtle and tranquil mind. During abiding, there is no fixed sequence (無前後); whichever of the three requires adjustment is regulated as needed, thereby bringing body, breath, and mind into a state of harmonious integration without conflict (和融不二). Here, herong buler (和融不二) refers to a practical state in which body, breath, and mind function harmoniously without conflict or mutual interference. In the phase of emerging, regulation proceeds in the reverse direction, “from the subtle to the coarse” (從細出麁), returning from the subtle state through the regulation of breath and body to the ordinary state. Harmonization, therefore, should be understood not as a fixed state but as a continuous and dynamic process of regulation that responds to the particular phase of practice and the practitioner’s condition.\nAlthough harmonization (調和) and proper practice (正修) are systematically distinguished in the Tiantai Xiaozhiguan, they are not functionally disconnected. <underline>In the text’s practice system, the regulation of physical and mental conditions in the fourth section leads through the preparatory methods (方便) of the fifth section to the actual practice of śamatha-vipaśyanā in the sixth section. In the practice of śamatha-vipaśyanā during seated meditation (坐中修止觀), the regulation of body, breath, and mind contributes to maintaining conditions conducive to meditation. In the practice of śamatha-vipaśyanā amid everyday circumstances and objects (歷緣對境修止觀), harmonization is functionally related to observing and regulating the state of the mind in daily life. </underline> A comparative examination of relevant passages in the Mohe zhiguan (摩訶止觀) and the Shi chan boluomi cidi famen (釋禪波羅蜜次第法門) shows that the relationship between preparatory methods and actual practice cannot be understood solely in terms of temporal sequence. <underline>However, the three texts differ in how they explain this relationship.</underline> Harmonization, while occupying a preparatory position prior to proper practice within the overall system, establishes the conditions necessary for the actual practice of śamatha-vipaśyanā and <underline>helps maintain and regulate the physical and mental conditions required during the process of practice.</underline> The five factors of harmonization in the Tiantai Xiaozhiguan can thu...",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "217",
+      "end_page": "244",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410056",
+      "keywords_kr": [
+        "천태소지관(天台小止觀)",
+        "조화(調和)",
+        "오사조화(五事調和)",
+        "신‧식‧심(身‧息‧心)",
+        "지관(止觀)",
+        "Tiantai Xiaozhiguan (天台小止觀)",
+        "Harmonization (調和)",
+        "Five Factors of Harmonization (五事調和)",
+        "Body–Breath–Mind (身‧息‧心)",
+        "Śamatha-Vipaśyanā (止觀)"
+      ],
+      "keywords_en": [],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410057",
+      "id": "ART003410057",
+      "kci_id": "ART003410057",
+      "title_kr": "『쁘라마나바르띠까』 「현량장」 제208-222송에 나타난 행상(行相)의 다양성과 지(知)의 단일성 연구",
+      "title_en": "A Study on the Diversity of Aspects and the Unity of Cognition in Pramāṇavārttika, Pratyakṣa Chapter, Verses 208-222",
+      "authors": [
+        {
+          "name": "이두수",
+          "affiliation": "동국대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "다르마끼르띠는 『쁘라마나바르띠까』(Pramāṇavārttika) 「현량장」 제201송에서 여러 색을 지닌 대상이 다양하기 때문에 하나가 아니라고 하면서도, 제221송에서는 다양한 행상이 현현하는 지(知, jñāna)에 대하여 단일성을 인정한다. 주석들에 따르면, 제208송에서 반론자는 감관지를 반례로 하여 제201송의 논리근거가 부정인(不定因)이라고 비판한다. 본 논문은 네 주석을 대조하여, 이 비판에 대한 답변에 필요한 결론과 제221송에서 인정되는 단일성의 관계를 고찰한다. 첫 번째 답변(제209-219송)에서는 다양하면서 단일한 지(知)가 승의적으로 성립하지 않으므로 반례가 부정되고, 외계에 대한 고찰이 세간의 지(知)에 따라 전개된다는 점이 제시된다. 두 번째 답변(제220-222송)에서는 다양하게 현현하는 지(知)를 인정하고서, 그 행상들이 외계의 부분색과 달리 분리되지 않음을 논증한다. 데벤드라붓디는 이 차이를 논리근거의 한정으로 명시한다. 분리 가능한 다양성으로 한정된 논리근거는 감관지에 없으므로 감관지는 반례가 아니다. 그러나 제221송에서 단일성이 무엇에 대하여 어떤 근거로 인정되는지는 주석에 따라 다르다. 샤꺄붓디는 다양하게 현현하는 지(知)가 앞선 주석에서 설명한 방식으로 하나라고 하고, 마노라타난딘은 지(知)를 본성으로 하는 청색 등이 세 성질에 의거하여 하나라고 하며, 쁘라즈냐까라굽따는 자기인식(svasaṃvedana)에 의거하여 다양한 행상을 지닌 지(知)가 하나임을 논증한다. 두 번째 답변은 행상의 궁극적 실재 여부를 확정하지 않고도 성립한다.",
+      "abstract_en": "In verse 201 of the Pratyakṣa chapter of the Pramāṇavārttika, Dharmakīrti argues that a multicolored object, because it is variegated (citra), is not one, yet in verse 221 he accepts unity for a cognition (jñāna) in which diverse aspects (ākāra) appear. According to the commentaries, the opponent in verse 208 cites sense cognition as a counterexample and objects that the reason given in verse 201 is inconclusive (anaikāntika). Comparing four commentaries, this paper examines how the conclusion required to meet this objection relates to the unity accepted in verse 221. The first reply (vv. 209-219) rejects the counterexample, since a cognition both variegated and one is not ultimately established, and states that the inquiry into external objects proceeds in accordance with worldly cognition. The second (vv. 220-222) accepts a cognition that appears variegated and argues that its aspects, unlike the colors of an external object’s parts, cannot be separated. Devendrabuddhi makes this difference explicit by qualifying the reason as separable variegation. So qualified, the reason is absent from sense cognition, which is therefore not a counterexample. The commentaries differ, however, as to what unity is predicated of in verse 221 and on what grounds. For Śākyabuddhi, the cognition that appears variegated is one in the manner explained earlier in the commentary. Manorathanandin holds that blue and the like, which have cognition as their nature, are one by virtue of three properties. Prajñākaragupta argues from self-awareness (svasaṃvedana) that the cognition with diverse aspects is one. The second reply holds without settling whether the aspects are ultimately real.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "245",
+      "end_page": "273",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410057",
+      "keywords_kr": [
+        "다르마끼르띠",
+        "『쁘라마나바르띠까』",
+        "행상(行相",
+        "ākāra)",
+        "다양성",
+        "단일성",
+        "Dharmakīrti",
+        "Pramāṇavārttika",
+        "aspect (ākāra)"
+      ],
+      "keywords_en": [
+        "diversity",
+        "unity"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410059",
+      "id": "ART003410059",
+      "kci_id": "ART003410059",
+      "title_kr": "마음과 세계는 어떻게 실재하는가 - 자성 없이 작용하는 사건 -",
+      "title_en": "In What Sense Are Mind and World Real? - Events That Function Without Intrinsic Nature -",
+      "authors": [
+        {
+          "name": "오연진",
+          "affiliation": "경기대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본고는 체르바스키가 불교논리학을 설명하면서 사용한 점찰나(點刹那, point-instant) 개념을 통해 마음과 세계의 존재 방식을 검토한다. 논의의 출발점은 점찰나를 인과적 효력을 지닌 찰나적 사건의 최소 지시로 인정하는 데 있다. 그러나 이러한 분석적 유효성과 세속적 기능성이 점찰나가 지시하는 찰나적 사건을 궁극적이고 자성적인 실재로 확정할 수 있음을 뜻하는 것은 아니다. 본고는 먼저 점찰나의 관점에서 지속하는 마음과 고정된 세계라는 표상을 비판하고, 마음과 세계가 조건에 따라 발생하고 소멸하는 관계적 과정으로 성립함을 살펴본다. 이어 다르마키르티의 인과적 효력론과 『中論』의 자성 비판을 대조하여, 점찰나가 가리키는 사건의 인과적 작용이 곧 그 사건의 자성적 실재성을 입증하는 것은 아님을 밝힌다. 이때 공은 사건의 부재나 기능의 소멸을 뜻하지 않는다. 점찰나는 세속적 설명에서 사건을 지시하고 인식과 세계의 관계를 분석하는 데 유효하지만, 그 유효성이 점찰나가 가리키는 사건의 독립된 자성을 입증하는 것은 아니다. 따라서 마음과 세계는 고정된 실체의 집합도, 단멸적 공무도 아니며, 조건에 따라 성립하고 작용하지만 독립된 자성을 갖지 않는 관계망으로 이해된다. 이러한 관점에서 점찰나는 실체론과 단멸론 어느 쪽에도 치우치지 않고 마음과 세계를 설명하는 중도적 분석 개념으로 제시된다.",
+      "abstract_en": "This article examines how mind and world arise and function without being conceived as independently existing substances. It draws on the notion of the point-instant employed by Theodor Stcherbatsky in his interpretation of Buddhist logic and asks whether its analytical usefulness entails the intrinsic existence of the event it designates. The point-instant is treated as a minimal analytical designation for a momentary event arising under specific conditions, rather than a physical atom of time or an ultimate constituent of reality.\nOn this basis, the continuity of mind is reconsidered through Yogācāra accounts of transformation and succession. Mind is understood as a conditioned stream of cognitive events. The experienced world is examined through relations among objects, sense faculties, consciousness, previous experience, and contextual conditions. Wonhyo’s account of cognition and Huayan discussions of mutual identity and interpenetration further illuminate this relational mode of arising.\nThe central philosophical issue is whether causal efficacy requires svabhāva. By comparing Dharmakīrti’s account of causal efficacy with the Madhyamaka critique of intrinsic nature in the Mūlamadhyamakakārikā, the article argues that an event’s causal functioning does not by itself establish its intrinsic existence. Emptiness does not negate causal activity; it denies that such activity requires an independently established substance. Both causal functioning and the absence of intrinsic nature can be discussed within conventional discourse. This conceptual inquiry is not identified with ultimate truth itself.\nThe point-instant thus serves as a Middle Way analytical concept for examining conditioned events without reifying them. Its usefulness does not establish an intrinsic nature in what it designates. Mind and world can therefore be understood as arising and functioning under conditions without svabhāva.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "275",
+      "end_page": "310",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410059",
+      "keywords_kr": [
+        "intrinsic nature (svabhāva)",
+        "점찰나(點刹那)",
+        "마음과 세계",
+        "공성(空性)",
+        "연기(緣起)",
+        "자성(自性)"
+      ],
+      "keywords_en": [
+        "point-instant",
+        "mind and world",
+        "emptiness",
+        "dependent arising"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410066",
+      "id": "ART003410066",
+      "kci_id": "ART003410066",
+      "title_kr": "성주산문의 형성 과정 연구 - 관련 비문의 내용 분석을 중심으로 -",
+      "title_en": "A Study on the Formation Process of the Seongju Mountain Lineage - Focusing on the Content Analysis of the Related Steles -",
+      "authors": [
+        {
+          "name": "송재민",
+          "affiliation": "동국대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본고는 신라 하대 성주산문의 형성 과정을 무염과 성주사에 관한 성주사비‧심묘사비‧낭혜화상비의 서술을 통해 고찰한다. 기존 연구는 개산조 무염의 법맥과 산문의 사회적 기반을 밝혀 왔다. 본고는 이러한 성과를 바탕으로 사찰의 제도적 기반, 수행 공동체의 형성, 선종 산문의 정체성이 어떠한 관계 속에서 드러나는지를 살폈다. 세 비문을 함께 읽는 근거는 최치원이 낭혜화상비에서 두 선행 비문의 서술 범위를 구획하고 자신의 비명을 그 연장선에 놓은 진술에 있다. 비편으로 전하는 성주사비는 사찰의 연원과 중앙 귀족의 시주, 불사의 내용을 전한다. 성주사가 국가불교적 사찰로서 제도적 기반을 갖추었음을 보여주는 편록 기사는 낭혜화상비에서 확인된다. 일실된 심묘사비는 최치원이 전한 서술 범위를 통해 분석하였다. 이 증언과 낭혜화상비의 선나별관 기사는 왕실의 후원 속에서 무염의 종교적 권위가 부각되는 양상을 보여준다. 낭혜화상비는 마조에서 보철을 거쳐 무염으로 이어지는 전법과 심전의 가풍을 제시하여 성주산문의 정체성을 드러낸다. 중앙 관인‧국왕‧육두품 문인이라는 찬자의 위치와 각 비문의 서술 초점을 함께 살핌으로써, 성주산문의 형성을 사찰의 물적‧제도적 기반, 무염을 중심으로 한 인적 결집, 법맥의 서술이 누적되는 과정으로 해석하였다.",
+      "abstract_en": "This study examines the formation process of the Seongju Mountain Lineage (Seongju-sanmun) in the late Silla period through a content analysis of three steles composed at different times concerning Master Muyeom (Nanghye-hwasang) and Seongjusa Temple: the Seongjusa-bi by Kim Ip-ji, the Simmyosa-bi attributed to King Heongang, and the Nanghye-hwasang-bi by Choe Chi-won. While existing scholarship has treated the Seongju Mountain Lineage either as an instance of the establishment of a Seon lineage centered on Muyeom or in terms of its social basis, this paper argues that its formation should be understood as a process: a gradual transition from a state-sponsored Buddhist temple, through a stage as a practice community, to a Seon mountain lineage. The treatment of the three steles as a single set of sources is grounded in Choe Chi-won’s own statement in the Nanghye-hwasang-bi, in which he explicitly demarcates the areas covered by the two preceding steles and confines his own epitaph to what remained. The analysis reveals that the Seongjusa-bi reflects the stage of a state-sponsored Buddhist temple supported by the royal house and true-bone aristocracy, the lost Simmyosa-bi—reconstructed through Choe Chi-won’s testimony—represents a transitional phase in which the narrative focus shifted to the religious authority of the practitioner, and the Nanghye-hwasang-bi articulates the lineage’s identity through Dharma transmission. The parallel movement between the composers’ social positions (court official, king, head-rank-six literatus) and the narrative subjects (state, practice community, dharma lineage) suggests that the formation of the lineage was a cumulative rather than disruptive transition. This study complements previous research focused on individual masters’ lineage succession and highlights the necessity of re-examining the formation of the Nine Mountain Schools of Seon from a structural perspective encompassing temples, practice communities, and institutional frameworks.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "313",
+      "end_page": "348",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410066",
+      "keywords_kr": [
+        "성주산문",
+        "무염",
+        "성주사비",
+        "심묘사비",
+        "낭혜화상비"
+      ],
+      "keywords_en": [
+        "Seongju Mountain Lineage",
+        "Muyeom",
+        "Seongjusa-bi",
+        "Simmyosa-bi",
+        "Nanghye-hwasang-bi"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410075",
+      "id": "ART003410075",
+      "kci_id": "ART003410075",
+      "title_kr": "이색 『목은집』의 등장인물 부목(夫牧, 夫目)에 대한 고찰",
+      "title_en": "A Study on the Figures Named Bumok(夫牧, 夫目) in Lee Saek’s Mogeunjip",
+      "authors": [
+        {
+          "name": "정지영",
+          "affiliation": "동국대학교",
+          "order": "1"
+        },
+        {
+          "name": "고영섭",
+          "affiliation": "동국대학교",
+          "order": "2"
+        }
+      ],
+      "abstract_kr": "본 연구는 고려 말 성리학자이자 정치가였던 이색의 『목은집』에 등장하는 부목(夫牧)과 부목(夫目)이 동일 인물일 가능성과 송광사와의 연관성에 대해 고찰한 것이다.\n이색은 평생에 걸쳐 많은 승려들과 교류하였고, 이색의 시와 산문을 모은 『목은집』에는 승려들이 등장하는 작품이 많이 수록되어있다. 『목은집』에 등장하는 100여명의 승려 중 부목(夫牧) 또는 부목(夫目)으로 불리는 인물이 있다. 선행연구에서는 두 사람을 동일 인물로 간주하였으며, 송광사 주지를 맡았다고 하였는데 이는 가지산문계와 사굴산문계가 번갈아 송광사 주지를 맡았다는 주장의 근거가 되었다. 본 연구에서는 부목 관련 문헌을 살펴보았다.\n부목(夫牧)과 부목(夫目)이 기록된 문헌은 총 5종이다. 부목(夫牧)은 『목은시고』 권4(1353년)와 『백암산정토사사적』 제3차 전장법회 참석자 명단(1358년)에 나타난다. 부목(夫目)은 『목은시고』 권17(1379년)과 권31(1381년)에 나타나며 『고려사』(1366-1367년)에서는 윤소종의 친족 승려[紹宗族僧]로 등장한다.\n부목(夫牧)은 법명으로 추정되며, 연화선사‧연화장로‧남전선사로 불린 것을 보아 연화사나 남전에 머물렀던 선종 승려인 것으로 보인다. 부목(夫目)은 법호로 추정되며, 그는 송광사에 있다가 수원으로 옮겼다. 송광사 주지를 맡았는지는 알 수 없다. 시기를 살폈을 때 부목(夫牧)은 1350년대 사료에 나타나고, 부목(夫目)은 1360년대-1380년 사료에 나타난다. 즉, 두 사료 사이에 십여년의 차이가 있다. 호칭, 머문 장소, 시기를 살펴보았을 때 5종의 문헌에서 공통적으로 언급되는 접점이 전무하고, 그 밖에 부목의 생몰년이나 기타 개인적인 행장을 알려주는 사료가 전혀 없기 때문에 현재로서는 두 사람을 동일 인물이라고 확정할 수 없으며, 송광사 주지를 맡았다고 볼 수 없다.",
+      "abstract_en": "This study examines whether Bumok(夫牧) and Bumok(夫目), who appear in the Mogeunjip(牧隱集) of Lee Saek, a late Goryeo Neo-Confucian scholar, were the same person, and whether he had any connection to Temple Songgwang.\nThe Mogeunjip features roughly one hundred monks associated with Lee Saek, including a figure called Bumok(夫牧) or Bumok(夫目). Previous studies regarded the two as the same person and claimed that he served as abbot of Temple Songgwang, which became the basis for the argument that the Bowoo faction(Mt. Gaji Monastery) and the Hyekeun faction(Mt. Sagul Monastery) alternated in holding the abbacy of the temple. This study re-examines the sources on Bumok.\nBumok(夫牧) and Bumok(夫目) are recorded in five sources. Bumok(夫牧) appears in volume 4 of the Mogeunsigo(1353) and in the list of participants in the third Jeonjang Assembly recorded in the Baegamsan Jeongtosa sajeok(1358). Bumok(夫目) appears in volumes 17 (1379) and 31 (1381) of the Mogeunsigo, and in the Goryeosa(1366–1367), where he is described as a relative of Yoon Sojong(尹紹宗).\nBumok(夫牧) is presumed to be a Dharma name(法名); since he was called Yeonhwaseonsa, Yeonhwajangno, and Namjeonseonsa, he appears to have been a Seon monk residing at Temple Yeonhwa or Namjeon. Bumok(夫目) is presumed to be a Dharma title(法號); he stayed at Temple Songgwang and later moved to Suwon, but whether he served as abbot cannot be determined. Bumok(夫牧) appears in sources from the 1350s, while Bumok(夫目) appears in sources from the 1360s to 1380, a gap of about a decade. Given their titles, residences, and periods, the five sources share no common point of contact, and none provides Bumok’s dates of birth and death or other biographical details. Therefore, it is currently impossible to conclude that the two were the same person or that he served as abbot of Temple Songgwang.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "349",
+      "end_page": "376",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410075",
+      "keywords_kr": [
+        "부목(夫牧)",
+        "부목(夫目)",
+        "이색",
+        "『목은집』",
+        "송광사",
+        "Bumok(夫牧)",
+        "Bumok(夫目)"
+      ],
+      "keywords_en": [
+        "Lee Saek",
+        "Mogeunjip",
+        "Temple Songgwang"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410077",
+      "id": "ART003410077",
+      "kci_id": "ART003410077",
+      "title_kr": "강화 전등사 기년 문화유산의 편년 집중과 사고 수호사찰의 복합문화유산적 가치 재고",
+      "title_en": "The Chronological Concentration of Dated Cultural Heritage at Jeondeungsa and a Reconsideration of Its Value as the Complex Cultural Heritage of a History Archive Guardian Temple",
+      "authors": [
+        {
+          "name": "문준영",
+          "affiliation": "전등사",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본고는 강화 전등사(傳燈寺)에서 조성된 기년(紀年) 문화유산을 복장발원문‧화기‧묵서명 등 1차 사료에 근거하여 편년하고, 그 시기적 집중의 원인과 정족산사고 수호사찰로서의 복합문화유산적 가치를 재검토하고자 한다. 강화군 보물 13건 가운데 7건이 전등사에 있으나, 이들이 왜 특정 시기에 집중해서 조성되었는지는 충분히 규명되지 않고 있었다.\n외부에서 이관된 철종(1097)과 묘법연화경 목판(1543)을 제외하면 전등사 조성 유산의 실증적 편년은 17세기 전반에서 시작되며, 조성 활동은 양식으로 추정되는 고려 말-조선 초, 17세기 전반, 19세기 후반-20세기 초의 세 시기에 집중된다. 17세기 전반에는 1605‧1614년 화재와 양란 이후 재건을 배경으로 대웅전과 수미단(1621), 목조석가여래삼불좌상(1623), 명경대(1627), 목조지장보살삼존상 및 시왕상(1636)이 잇달아 조성되었고, 근대에는 병인양요 이후 정비와 왕실 발원의 잔영 속에서 다양한 불화(1884‧1916‧1918)가 제작되었다. 후원 주체는 고려 왕실, 조선 전기 향촌 사회, 조선 후기 국가 기록 수호 체제, 근대 사찰 승려와 신도들에 의해 이행하였다.\n전등사 문화유산의 특수성은 편년 기준작의 밀집, 외래 요소의 창의적 변용, 광역 장인 네트워크의 결절점, 삼랑성‧정족산사고와 결합한 복합문화유산적 중층성에 있다. 특히 사찰‧사고‧성곽이 본래 공간 구조를 유지하고 병인양요에서 수호 기능이 검증된 점은 다른 사고 수호사찰과 구별된다. 따라서 그 보존과 활용은 개별 유산이 아닌 복합문화유산에 대한 통합 관리체계로 접근해야 한다.",
+      "abstract_en": "Drawing on primary sources such as dedicatory texts, painting inscriptions, and ink inscriptions, this study dates the cultural heritage produced at Jeondeungsa in Ganghwa and reexamines why it clusters in certain periods and what value it holds as the complex cultural heritage of a temple that guarded the Jeongjoksan History Archive. Seven of the thirteen Treasures in Ganghwa belong to Jeondeungsa, yet the reasons for this clustering remain unclear.\nExcluding the iron bell (1097) and the Lotus Sutra woodblocks (1543), both transferred from elsewhere, the documented chronology of works made at the temple begins in the early seventeenth century. Production concentrates in three periods: late Goryeo to early Joseon, dated on stylistic grounds; the early seventeenth century; and the late nineteenth to early twentieth century. In the second period, after the fires of 1605 and 1614 and amid postwar reconstruction, Daeungjeon Hall and its Sumidan altar (1621), the Sakyamuni Buddha triad by the monk-sculptor Suyeon (1623), the mirror stands (1627), and the Ksitigarbha triad with the Ten Kings (1636) were completed. In the third, paintings by Chugyeon and other monk-painters (1884, 1916, 1918) were produced amid restoration after the French campaign of 1866 and lingering royal patronage. Patronage shifted from the Goryeo royal house to local society, then to the state archive-guarding system, and finally to the temple itself.\nThis heritage is distinctive for its density of securely dated works, its creative adaptation of foreign elements, its position in supra-regional artisan networks, and its layered union with Samnangseong Fortress and the archive. Unlike other archive-guarding temples, the temple, archive, and fortress retain their original spatial arrangement, and their protective function was tested in battle in 1866. Preservation and use should therefore be managed as a landscape rather than as individual objects.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "377",
+      "end_page": "414",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410077",
+      "keywords_kr": [
+        "전등사",
+        "기년 문화유산",
+        "편년",
+        "정족산사고",
+        "복합문화유산"
+      ],
+      "keywords_en": [
+        "Jeondeungsa Temple",
+        "dated cultural heritage",
+        "chronology",
+        "Jeongjoksan History Archive",
+        "complex cultural heritage"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003410081",
+      "id": "ART003410081",
+      "kci_id": "ART003410081",
+      "title_kr": "『조주록』에 나타난 조주 선상담 - 일상사의 심리학 -",
+      "title_en": "Seon Counseling of Zhaozhou in the Zhaozhou lu - A Psychology of Everyday Affairs -",
+      "authors": [
+        {
+          "name": "윤희조",
+          "affiliation": "서울불교대학원대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본고는 조주(趙州)의 선문답을 선상담의 관점에서 분석하여, 그의 제접법이 일상사(日常事)로 수렴한다는 점을 밝힌다. 조주가 병으로 지목하는 것은 간택(揀擇)이며, 목표로 삼는 평상심(平常心)은 그 간택이 멎은 자리이다.\n첫째, 조주의 기여는 물려받은 개념의 층위를 옮긴 데 있다. 혜능이 자성(自性)을, 마조가 평상심(平常心)을 말한 자리에서 조주는 일상사(日常事)를 든다. 성(性)에서 심(心)으로, 심에서 사(事)로 층위가 구체화된다. 조주가 일상사를 통해서 보이려 한 것은 존재들 사이의 연결성이다. 차 한 잔과 부처가 이미 이어져 있음이 드러나는 것이며, 가장 가까운 것에서 확인될수록 그 연결은 촘촘해진다.\n둘째, 이 층위의 이동은 응답 방식의 분포로 확인된다. 본고는 저본 전체를 553항목으로 나누고, 응답이 무엇으로 이루어졌는가를 기준으로 열세 가지 방식으로 분류하였다. 물음이 선 자리를 정지시키는 차단 계열이 46.7%, 눈앞의 것을 보이는 드러냄 계열이 44.3%로 두 계열의 비중이 거의 같다.\n셋째, 무매개성은 일상사의 결과이다. 방법론의 근거인 본분사(本分事)는 근기를 헤아려 접하지 않겠다는 선언이며, 헤아림 없이 맞이할 수 있는 것은 이미 주어져 있는 일뿐이므로 본분사는 일상의 일이 된다. 응답 방식이 열세 가지에 이르면서도 어느 하나로 굳지 않는다는 사실이 이를 보여준다. 답할 자리가 이미 눈앞에 있어 그 사이를 이어 줄 것이 필요 없기 때문이다.",
+      "abstract_en": "This paper analyzes the Seon dialogues of Zhaozhou (趙州) from the perspective of Seon counseling and shows that his method of receiving students converges on everyday affairs (日常事). The affliction Zhaozhou identifies is discriminative choosing (揀擇), and the ordinary mind (平常心) he takes as his goal is the place where such choosing has ceased.\nFirst, Zhaozhou’s contribution lies in shifting the register of the concepts he inherited. Where Huineng spoke of self-nature (自性) and Mazu of the ordinary mind, Zhaozhou points to everyday affairs. A sequence thus emerges in which the register descends and becomes more concrete, from nature (性) to mind (心), and from mind to affairs (事). What Zhaozhou sought to show through everyday affairs is the connectedness among beings.\nSecond, this shift in register is confirmed by the distribution of response modes. This paper divides the entire source text into 553 units and classifies them into thirteen modes according to what each response is made of. The blocking series, which suspends the ground on which a question stands, accounts for 46.7%, and the disclosing series, which shows what lies before one’s eyes, accounts for 44.3%, so the two series carry nearly equal weight.\nThird, the absence of mediation is a consequence of everyday affairs. The original portion (本分事), the ground of Zhaozhou’s method, is a declaration that he will not receive people by gauging their capacities. Since what can be received without gauging is only what is already given, the original portion becomes the affair of everyday life. That his responses range over thirteen modes without hardening into any one of them shows this. Because the place of the answer already lies before one’s eyes, nothing is needed to bridge the gap between question and answer.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "417",
+      "end_page": "452",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410081",
+      "keywords_kr": [
+        "조주종심",
+        "선상담",
+        "일상사",
+        "평상심",
+        "본분사"
+      ],
+      "keywords_en": [
+        "Zhaozhou Congshen",
+        "Seon Counseling",
+        "Everyday Affairs",
+        "Ordinary Mind",
+        "Original Portion"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003409986",
+      "id": "ART003409986",
+      "kci_id": "ART003409986",
+      "title_kr": "불교 수행 구인과 영적안녕감의 측정론적 불일치 - 종교적 안녕 하위척도의 유신론적 편향에 관한 실증적 검토 -",
+      "title_en": "Measurement Mismatch between Buddhist Practice Constructs and Spiritual Well-Being - An Empirical Examination of Theistic Bias in the Religious Well-Being Subscale -",
+      "authors": [
+        {
+          "name": "정우현",
+          "affiliation": "서강대학교",
+          "order": "1"
+        },
+        {
+          "name": "황수남",
+          "affiliation": "동국대학교",
+          "order": "2"
+        }
+      ],
+      "abstract_kr": "영적안녕척도(SWBS)는 흔히 총점으로 쓰이지만 원판 문항의 절반은 인격신과의 관계를 묻는다. 신을 구원론의 중심에 두지 않는 불교의 구인을 측정하면서 두 문항군을 합산해도 되는지를 성인 361명의 자료로 검토했다. 팔정도 80문항, 사성제 40문항, 최상순 번안 계열의 18문항 5점 수정판 SWBS를 썼다. 2요인 모형은 단일요인 모형보다 우월했으나 적합도 기준에는 미달했다. 팔정도는 실존적 안녕(EWB)과 .635, 종교적 안녕(RWB)과 .317의 상관을 보였다. 총점과의 상관(.532)은 EWB와의 관계를 약 .10 과소추정하고 RWB와의 관계를 약 .21 과대추정했으며, 성분 수준에서 유의했던 성차는 총점 수준에서 유의하지 않았다. RWB와의 상관은 종교 집단(.366)보다 무종교 집단(.104)에서 유의하게 작았고 EWB에서는 이런 차이가 확인되지 않았다. 이 양상은 범위 축소, 문항 극성, 사회적 바람직성을 점검한 뒤에도 유지되었고 요인부하 동일성도 잠정 지지되었다. 다만 절편 동일성은 확보되지 않았고 종교 집단 사이의 차이는 탐색적 수준에 머문다. RWB는 ‘신의 도움’에 대한 믿음과 .681의 상관을 보였다. 이 표본에서 RWB는 영적 안녕의 한 차원보다 유신론적 신념에 가까운 지표로 기능한 것으로 보인다. 교학의 관점에서 보면 두 불교 척도는 수행의 성취가 아니라 세간 층위의 자기기술을 담으며, 수련 시간보다 사회적 바람직성과 더 강하게 이어졌다. 결과는 최상순 계열의 18문항 수정판에 한정되며, 불교 구인 연구에서는 두 하위척도를 분리해 보고할 것을 제안한다.",
+      "abstract_en": "The Spiritual Well-Being Scale (SWBS) is usually scored as a single composite, although half of its original items ask about a relationship with a personal God. This study asks whether that composite is defensible when the construct under study comes from Buddhism, a tradition that does not place a deity at the center of its soteriology. Data came from 361 Korean adults who completed an 80-item Noble Eightfold Path scale, a 40-item Four Noble Truths scale, and an 18-item, five-point modification of Choi’s (1990) Korean SWBS. The two-factor model outperformed a single-factor model but did not meet conventional fit criteria. The Eightfold Path scale correlated .635 with Existential Well-Being (EWB) and .317 with Religious Well-Being (RWB), a significant difference, and the composite (.532) misrepresented both. The RWB association was significantly weaker among religiously unaffiliated respondents (r = .104, 95% CI [−.07, .27]) than among affiliated ones (r = .366; z = 2.44, p = .015), whereas no difference was detected for the EWB association. The pattern held after checks for range restriction, item polarity, and social desirability. Metric invariance between Buddhist and unaffiliated respondents was tentatively supported, but scalar invariance was not, and differences among the religious groups did not survive correction for multiple comparisons. RWB correlated .681 with a single item on belief in divine help. In this sample, RWB appears to function less as a dimension of spiritual well-being than as an indicator close to theistic belief. Read against the Dhammacakkappavattana-sutta and the Mahācattārīsaka-sutta, the two Buddhist scales capture mundane self-description rather than completed realization, and they track social desirability more closely than practice time. The findings are limited to the modified 18-item version. Researchers studying Buddhist constructs should report the two subscales separately.",
+      "journal_name": "한국불교학",
+      "year": "2026",
+      "volume": "120",
+      "issue": "",
+      "start_page": "453",
+      "end_page": "504",
+      "doi": "",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003409986",
+      "keywords_kr": [
+        "불교수행",
+        "팔정도 척도",
+        "영적안녕척도",
+        "종교적 안녕",
+        "유신론적 편향"
+      ],
+      "keywords_en": [
+        "Buddhist practice",
+        "Noble Eightfold Path Scale",
+        "Spiritual Well-Being Scale",
+        "religious well-being",
+        "theistic bias"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "한국불교학회",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "120",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
     }
   ]
 }
