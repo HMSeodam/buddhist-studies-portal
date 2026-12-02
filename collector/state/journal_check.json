@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -239,7 +239,7 @@
       "comparable": 742,
       "comparable_matched": 742,
       "match_rate": 1.0,
-      "new": 4
+      "new": 0
     },
     "불교학연구": {
       "riss": 953,
@@ -419,7 +419,7 @@
       "comparable": 1041,
       "comparable_matched": 1041,
       "match_rate": 1.0,
-      "new": 14
+      "new": 0
     },
     "한마음연구": {
       "riss": 155,
@@ -488,7 +488,7 @@
     },
     {
       "kci_name": "불교문화재연구",
-      "records": 7,
+      "records": 9,
       "best": null,
       "matched": 0,
       "rate": 0.0,
