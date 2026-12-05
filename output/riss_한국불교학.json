@@ -4,7 +4,7 @@
     "category": "불교학",
     "impact_factor": 0.85,
     "control_no": "cb236634237a7a74",
-    "last_updated": "2026-12-01"
+    "last_updated": "2026-12-06"
   },
   "articles": [
     {
@@ -60024,9 +60024,7 @@
       "riss_id": "3862f412986185f37ecd42904f0c5d65"
     },
     {
-      "article_id": "ART003409996",
-      "id": "ART003409996",
-      "kci_id": "ART003409996",
+      "article_id": "e597cc71067784aec85d2949c297615a",
       "title_kr": "『법집별행록절요병입사기』에 나타난 수행자의 병통과 선오후수",
       "title_en": "The Maladies of Buddhist Practitioners and Enlightenment-Driven Practice (先悟後修) in the Beopjipbyeolhaengnok Jeoryo Byeongip Sagi",
       "authors": [
@@ -60045,7 +60043,7 @@
       "start_page": "9",
       "end_page": "40",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784aec85d2949c297615a",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003409996",
       "keywords_kr": [
         "지눌",
@@ -60062,20 +60060,19 @@
         "Principles of Practice"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003409996",
+      "id": "e597cc71067784aec85d2949c297615a",
+      "kci_id": "ART003409996",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784aec85d2949c297615a"
     },
     {
-      "article_id": "ART003410007",
-      "id": "ART003410007",
-      "kci_id": "ART003410007",
+      "article_id": "e597cc71067784aee9810257f7042666",
       "title_kr": "백파 긍선 『禪要記』의 삼종선 수행론에 나타난 수증계위와 법통 계승의 구조",
       "title_en": "The Structure of the Stages of Practice and Realization and Dharma-Lineage Transmission in Baekpa Geungseon’s Theory of the Three Types of Seon in the Seonyogi (禪要記)",
       "authors": [
@@ -60094,7 +60091,7 @@
       "start_page": "41",
       "end_page": "80",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784aee9810257f7042666",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410007",
       "keywords_kr": [
         "백파 긍선 『禪要記』",
@@ -60110,20 +60107,19 @@
       ],
       "keywords_en": [],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410007",
+      "id": "e597cc71067784aee9810257f7042666",
+      "kci_id": "ART003410007",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784aee9810257f7042666"
     },
     {
-      "article_id": "ART003410035",
-      "id": "ART003410035",
-      "kci_id": "ART003410035",
+      "article_id": "e597cc71067784aed18150b21a227875",
       "title_kr": "통일신라 이불병좌상의 도상적 성격 재검토",
       "title_en": "A Reconsideration of the Iconographic Character of Two Buddhas Seated Side by Side in Unified Silla",
       "authors": [
@@ -60142,7 +60138,7 @@
       "start_page": "81",
       "end_page": "118",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784aed18150b21a227875",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410035",
       "keywords_kr": [
         "Śākyamuni and Prabhūtaratna",
@@ -60159,20 +60155,19 @@
         "Homogeneous Two-Buddha Images"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410035",
+      "id": "e597cc71067784aed18150b21a227875",
+      "kci_id": "ART003410035",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784aed18150b21a227875"
     },
     {
-      "article_id": "ART003410041",
-      "id": "ART003410041",
-      "kci_id": "ART003410041",
+      "article_id": "e597cc71067784ae6aae8a972f9116fb",
       "title_kr": "부석사 금동관음보살좌상 사건을 통해 본 사찰의 법적 주체성",
       "title_en": "Legal Subjectivity of Buddhist Temples Examined through the Case of the Gilt-Bronze Seated Avalokiteśvara Bodhisattva of Buseoksa Temple",
       "authors": [
@@ -60191,7 +60186,7 @@
       "start_page": "119",
       "end_page": "148",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784ae6aae8a972f9116fb",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410041",
       "keywords_kr": [
         "부석사",
@@ -60208,20 +60203,19 @@
         "Legal Capacity"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410041",
+      "id": "e597cc71067784ae6aae8a972f9116fb",
+      "kci_id": "ART003410041",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784ae6aae8a972f9116fb"
     },
     {
-      "article_id": "ART003410046",
-      "id": "ART003410046",
-      "kci_id": "ART003410046",
+      "article_id": "032a408cdf7e9e1f6aae8a972f9116fb",
       "title_kr": "배제에서 분화로 - 불교정화운동(1954-1962)의 배타적 정통화와 승가상의 재구성 -",
       "title_en": "From Exclusion to Differentiation - Exclusionary Orthodoxization in the Buddhist Purification Movement (1954-1962) and the Reconstruction of the Sangha Ideal -",
       "authors": [
@@ -60240,7 +60234,7 @@
       "start_page": "149",
       "end_page": "180",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=032a408cdf7e9e1f6aae8a972f9116fb",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410046",
       "keywords_kr": [
         "Man’am",
@@ -60257,20 +60251,19 @@
         "functional differentiation"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410046",
+      "id": "032a408cdf7e9e1f6aae8a972f9116fb",
+      "kci_id": "ART003410046",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "032a408cdf7e9e1f6aae8a972f9116fb"
     },
     {
-      "article_id": "ART003410053",
-      "id": "ART003410053",
-      "kci_id": "ART003410053",
+      "article_id": "e597cc71067784ae47de9c1710b0298d",
       "title_kr": "사띠의 동태적 작동 구조 - pajānāti, sikkhati, anupassanā의 기능적 관계를 중심으로 -",
       "title_en": "The Dynamic Operational Structure of Sati - Functional Relations among Pajānāti, Sikkhati, and Anupassanā -",
       "authors": [
@@ -60289,7 +60282,7 @@
       "start_page": "183",
       "end_page": "216",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784ae47de9c1710b0298d",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410053",
       "keywords_kr": [
         "pajānāti",
@@ -60306,20 +60299,19 @@
         "functional stability"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410053",
+      "id": "e597cc71067784ae47de9c1710b0298d",
+      "kci_id": "ART003410053",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784ae47de9c1710b0298d"
     },
     {
-      "article_id": "ART003410056",
-      "id": "ART003410056",
-      "kci_id": "ART003410056",
+      "article_id": "e597cc71067784ae7ecd42904f0c5d65",
       "title_kr": "『천태소지관』의 조화(調和)에 나타난 지관 수행의 구조",
       "title_en": "The Structure of Śamatha-Vipaśyanā Practice in the Harmonization(調和) of the Tiantai Xiaozhiguan",
       "authors": [
@@ -60338,7 +60330,7 @@
       "start_page": "217",
       "end_page": "244",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784ae7ecd42904f0c5d65",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410056",
       "keywords_kr": [
         "천태소지관(天台小止觀)",
@@ -60354,20 +60346,19 @@
       ],
       "keywords_en": [],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410056",
+      "id": "e597cc71067784ae7ecd42904f0c5d65",
+      "kci_id": "ART003410056",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784ae7ecd42904f0c5d65"
     },
     {
-      "article_id": "ART003410057",
-      "id": "ART003410057",
-      "kci_id": "ART003410057",
+      "article_id": "e597cc71067784ae4884a65323211ff0",
       "title_kr": "『쁘라마나바르띠까』 「현량장」 제208-222송에 나타난 행상(行相)의 다양성과 지(知)의 단일성 연구",
       "title_en": "A Study on the Diversity of Aspects and the Unity of Cognition in Pramāṇavārttika, Pratyakṣa Chapter, Verses 208-222",
       "authors": [
@@ -60386,7 +60377,7 @@
       "start_page": "245",
       "end_page": "273",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784ae4884a65323211ff0",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410057",
       "keywords_kr": [
         "다르마끼르띠",
@@ -60404,20 +60395,19 @@
         "unity"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410057",
+      "id": "e597cc71067784ae4884a65323211ff0",
+      "kci_id": "ART003410057",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784ae4884a65323211ff0"
     },
     {
-      "article_id": "ART003410059",
-      "id": "ART003410059",
-      "kci_id": "ART003410059",
+      "article_id": "e597cc71067784aeb7998d826d417196",
       "title_kr": "마음과 세계는 어떻게 실재하는가 - 자성 없이 작용하는 사건 -",
       "title_en": "In What Sense Are Mind and World Real? - Events That Function Without Intrinsic Nature -",
       "authors": [
@@ -60436,7 +60426,7 @@
       "start_page": "275",
       "end_page": "310",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784aeb7998d826d417196",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410059",
       "keywords_kr": [
         "intrinsic nature (svabhāva)",
@@ -60453,20 +60443,19 @@
         "dependent arising"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410059",
+      "id": "e597cc71067784aeb7998d826d417196",
+      "kci_id": "ART003410059",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784aeb7998d826d417196"
     },
     {
-      "article_id": "ART003410066",
-      "id": "ART003410066",
-      "kci_id": "ART003410066",
+      "article_id": "032a408cdf7e9e1fd18150b21a227875",
       "title_kr": "성주산문의 형성 과정 연구 - 관련 비문의 내용 분석을 중심으로 -",
       "title_en": "A Study on the Formation Process of the Seongju Mountain Lineage - Focusing on the Content Analysis of the Related Steles -",
       "authors": [
@@ -60485,7 +60474,7 @@
       "start_page": "313",
       "end_page": "348",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=032a408cdf7e9e1fd18150b21a227875",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410066",
       "keywords_kr": [
         "성주산문",
@@ -60502,20 +60491,19 @@
         "Nanghye-hwasang-bi"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410066",
+      "id": "032a408cdf7e9e1fd18150b21a227875",
+      "kci_id": "ART003410066",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "032a408cdf7e9e1fd18150b21a227875"
     },
     {
-      "article_id": "ART003410075",
-      "id": "ART003410075",
-      "kci_id": "ART003410075",
+      "article_id": "e597cc71067784ae7f7a54760bb41745",
       "title_kr": "이색 『목은집』의 등장인물 부목(夫牧, 夫目)에 대한 고찰",
       "title_en": "A Study on the Figures Named Bumok(夫牧, 夫目) in Lee Saek’s Mogeunjip",
       "authors": [
@@ -60539,7 +60527,7 @@
       "start_page": "349",
       "end_page": "376",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784ae7f7a54760bb41745",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410075",
       "keywords_kr": [
         "부목(夫牧)",
@@ -60556,20 +60544,19 @@
         "Temple Songgwang"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410075",
+      "id": "e597cc71067784ae7f7a54760bb41745",
+      "kci_id": "ART003410075",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784ae7f7a54760bb41745"
     },
     {
-      "article_id": "ART003410077",
-      "id": "ART003410077",
-      "kci_id": "ART003410077",
+      "article_id": "032a408cdf7e9e1fe9810257f7042666",
       "title_kr": "강화 전등사 기년 문화유산의 편년 집중과 사고 수호사찰의 복합문화유산적 가치 재고",
       "title_en": "The Chronological Concentration of Dated Cultural Heritage at Jeondeungsa and a Reconsideration of Its Value as the Complex Cultural Heritage of a History Archive Guardian Temple",
       "authors": [
@@ -60588,7 +60575,7 @@
       "start_page": "377",
       "end_page": "414",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=032a408cdf7e9e1fe9810257f7042666",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410077",
       "keywords_kr": [
         "전등사",
@@ -60605,20 +60592,19 @@
         "complex cultural heritage"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410077",
+      "id": "032a408cdf7e9e1fe9810257f7042666",
+      "kci_id": "ART003410077",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "032a408cdf7e9e1fe9810257f7042666"
     },
     {
-      "article_id": "ART003410081",
-      "id": "ART003410081",
-      "kci_id": "ART003410081",
+      "article_id": "e597cc71067784aeb36097776a77e665",
       "title_kr": "『조주록』에 나타난 조주 선상담 - 일상사의 심리학 -",
       "title_en": "Seon Counseling of Zhaozhou in the Zhaozhou lu - A Psychology of Everyday Affairs -",
       "authors": [
@@ -60637,7 +60623,7 @@
       "start_page": "417",
       "end_page": "452",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e597cc71067784aeb36097776a77e665",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410081",
       "keywords_kr": [
         "조주종심",
@@ -60654,20 +60640,19 @@
         "Original Portion"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003410081",
+      "id": "e597cc71067784aeb36097776a77e665",
+      "kci_id": "ART003410081",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "e597cc71067784aeb36097776a77e665"
     },
     {
-      "article_id": "ART003409986",
-      "id": "ART003409986",
-      "kci_id": "ART003409986",
+      "article_id": "01abbd65cad11de37ecd42904f0c5d65",
       "title_kr": "불교 수행 구인과 영적안녕감의 측정론적 불일치 - 종교적 안녕 하위척도의 유신론적 편향에 관한 실증적 검토 -",
       "title_en": "Measurement Mismatch between Buddhist Practice Constructs and Spiritual Well-Being - An Empirical Examination of Theistic Bias in the Religious Well-Being Subscale -",
       "authors": [
@@ -60691,7 +60676,7 @@
       "start_page": "453",
       "end_page": "504",
       "doi": "",
-      "riss_url": "",
+      "riss_url": "https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=01abbd65cad11de37ecd42904f0c5d65",
       "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003409986",
       "keywords_kr": [
         "불교수행",
@@ -60708,15 +60693,16 @@
         "theistic bias"
       ],
       "ai_keywords": [],
-      "source": "KCI",
-      "publisher": "한국불교학회",
-      "kci_year": "2026",
-      "kci_volume": "",
-      "kci_issue": "120",
+      "source": "RISS",
+      "detail": "kci",
+      "kci_hint": "ART003409986",
+      "id": "01abbd65cad11de37ecd42904f0c5d65",
+      "kci_id": "ART003409986",
       "sources": [
+        "RISS",
         "KCI"
       ],
-      "riss_id": ""
+      "riss_id": "01abbd65cad11de37ecd42904f0c5d65"
     }
   ]
 }

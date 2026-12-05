@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -344,7 +344,7 @@
       "comparable": 0,
       "comparable_matched": 0,
       "match_rate": null,
-      "new": 7
+      "new": 0
     },
     "정토학연구": {
       "riss": 430,
@@ -407,17 +407,17 @@
       "new": 0
     },
     "한국불교학": {
-      "riss": 1450,
+      "riss": 1464,
       "riss_dups": 0,
       "kci": 1055,
       "kci_links": 44,
-      "paired": 1041,
-      "kci_only": 14,
+      "paired": 1055,
+      "kci_only": 0,
       "scheme": "i2v",
       "held": 0,
       "bad_publishers": [],
-      "comparable": 1041,
-      "comparable_matched": 1041,
+      "comparable": 1055,
+      "comparable_matched": 1055,
       "match_rate": 1.0,
       "new": 0
     },
