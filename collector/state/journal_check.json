@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -227,17 +227,17 @@
       "new": 0
     },
     "불교학보": {
-      "riss": 1273,
+      "riss": 1277,
       "riss_dups": 20,
       "kci": 746,
       "kci_links": 40,
-      "paired": 742,
-      "kci_only": 4,
+      "paired": 746,
+      "kci_only": 0,
       "scheme": "same",
       "held": 0,
       "bad_publishers": [],
-      "comparable": 742,
-      "comparable_matched": 742,
+      "comparable": 746,
+      "comparable_matched": 746,
       "match_rate": 1.0,
       "new": 0
     },
