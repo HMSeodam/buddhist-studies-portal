@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -19,17 +19,17 @@
     "강좌미술사": {
       "riss": 833,
       "riss_dups": 12,
-      "kci": 236,
+      "kci": 250,
       "kci_links": 356,
       "paired": 235,
-      "kci_only": 1,
+      "kci_only": 15,
       "scheme": "i2v",
       "held": 0,
       "bad_publishers": [],
       "comparable": 223,
       "comparable_matched": 222,
       "match_rate": 0.996,
-      "new": 0
+      "new": 14
     },
     "대각사상": {
       "riss": 415,
