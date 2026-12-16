@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -29,7 +29,7 @@
       "comparable": 223,
       "comparable_matched": 222,
       "match_rate": 0.996,
-      "new": 14
+      "new": 0
     },
     "대각사상": {
       "riss": 415,
