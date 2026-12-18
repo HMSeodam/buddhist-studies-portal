@@ -22473,6 +22473,102 @@
       "kci_volume": "",
       "kci_issue": "2",
       "riss_hint": "05f3e6b8a6305dd0ffe0bdc3ef48d419"
+    },
+    {
+      "article_id": "ART003416226",
+      "id": "ART003416226",
+      "kci_id": "ART003416226",
+      "title_kr": "쇼펜하우어, 에리히 프롬 그리고 지눌",
+      "title_en": "Schopenhauer, Erich Fromm, and Jinul",
+      "authors": [
+        {
+          "name": "박찬국",
+          "affiliation": "서울대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "쇼펜하우어가 주로 활동했던 19세기는 서구 제국주의가 세계를 지배했던 시대로 동양인들에 대한 서양인들의 멸시가 극에 달했던 시대다. 이러한 시대에 쇼펜하우어는 극히 예외적으로 불교를 높이 평가했다. 쇼펜하우어의 명성이 유럽 전역에서 높아지면서 불교에 대한 서양인들의 관심도 높아지게 되었다. 쇼펜하우어는 이렇게 서양인들 사이에서 불교에 관한 관심을 환기하는 데 크게 기여했지만, 다른 한편으로는 서양인들이 쇼펜하우어의 철학을 통해서 불교를 이해하게 되는 상황을 조성했다. 이러한 상황에서 우리는 쇼펜하우어의 불교 이해가 얼마나 정확한 것인지를 살펴볼 필요가 있다.\n쇼펜하우어가 자신의 철학과 불교가 근본적으로 동일하다고 본 반면에, 필자는 양자 사이에는 넘어서기 어려운 차이가 존재한다고 생각한다. 더 나아가 필자는 쇼펜하우어 철학에는 간과할 수 없는 큰 모순이 존재하며, 이러한 모순을 불교가 해소할 수 있다고 생각한다. 이 글에서는 쇼펜하우어 철학과 불교 사이의 차이를 쇼펜하우어와 지눌을 비교함으로써 밝히는 동시에 쇼펜하우어 철학이 범하고 있는 모순을 지눌의 사상을 통해서 해소하고자 한다. 그리고 지눌의 사상을 살펴보기 전에 쇼펜하우어 철학이 범하는 모순을 극복하는 대안적인 인간관으로서 에리히 프롬의 인간관을 살펴볼 것이다. 필자는 에리히 프롬의 인간관과 지눌의 사상은 서로 보완할 수 있다고 보며, 더 나아가 지눌의 사상은 에리히 프롬의 사상이 갖는 일정한 문제점을 해소하는 데 도움이 될 수 있다고 본다.",
+      "abstract_en": "During the 19th century, when Schopenhauer was mainly active, Western imperialism dominated the world, and Westerners' contempt for Asians reached its peak. In such an era, Schopenhauer exceptionally held Buddhism in high regard. As Schopenhauer's reputation grew throughout Europe, Western interest in Buddhism also increased. While Schopenhauer thus contributed significantly to raising interest in Buddhism among Westerners, he also created a situation where Westerners came to understand Buddhism through the lens of his philosophy. Nietzsche, who was greatly influenced by Schopenhauer, understood Buddhism through Schopenhauer’s eyes. Nietzsche viewed Buddhism as a pessimistic philosophy that regards reality as a world of suffering and preaches an escape from reality into inner peace, as well as a philosophy for the elderly who have lost their healthy and active vitality and are weary of life. Nietzsche's understanding and evaluation of Buddhism are based on Schopenhauer's interpretation of Buddhism.\nWhile Schopenhauer considered his philosophy and Buddhism to be fundamentally identical, I believe there exists an insurmountable difference between the two. Furthermore, I argue that Schopenhauer's philosophy contains a major, unignorable contradiction, which Buddhism can resolve. In this text, I aim to clarify the differences between Schopenhauer's philosophy and Buddhism by comparing Schopenhauer with Jinul, while also resolving the contradiction inherent in Schopenhauer's philosophy through Jinul's thought. Before examining Jinul's thought, I will look at Erich Fromm’s view of human nature as an alternative perspective that overcomes the contradiction in Schopenhauer's philosophy. I contend that Erich Fromm’s view of human nature and Jinul’s thought can complement each other, and furthermore, that Jinul’s thought can help resolve certain issues present in Fromm’s philosophy.",
+      "journal_name": "보조사상",
+      "year": "2026",
+      "volume": "",
+      "issue": "76",
+      "start_page": "9",
+      "end_page": "38",
+      "doi": "10.22859/bojoss.2026..76.001",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003416226",
+      "keywords_kr": [
+        "쇼펜하우어",
+        "에리히 프롬",
+        "지눌",
+        "불교",
+        "염세주의"
+      ],
+      "keywords_en": [
+        "Schopenhauer",
+        "Erich Fromm",
+        "Jinul",
+        "Buddhism",
+        "Pessimism"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "보조사상연구원",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "76"
+    },
+    {
+      "article_id": "ART003416229",
+      "id": "ART003416229",
+      "kci_id": "ART003416229",
+      "title_kr": "보조 지눌의 돈오점수론과 르네 지라르의 희생양 이론에 대한 비교종교학적 이해 - 모방 욕망과 명리 추구에 관한 규범적 책임성 문제를 중심으로 -",
+      "title_en": "A Comparative Religious Study of Bojo Jinul's Sudden Enlightenment and Gradual Cultivation and René Girard's Scapegoat Theory: With a Focus on Normative Responsibility",
+      "authors": [
+        {
+          "name": "류제동",
+          "affiliation": "서강대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 논문은 현대 사회의 극심한 갈등과 폭력의 원인을 규명하고 이를 극복하기 위한 대안으로서 르네 지라르(René Girard)의 ‘희생양 이론’에서 모방 욕망 분석과 보조 지눌(普照知訥)의 ‘돈오점수론(頓悟漸修論)’에서 명리 추구 비판을 비교종교학적 관점에서 규범적 책임성 문제를 중심으로 고찰한다. 지라르는 인간의 갈등이 생물학적 욕구가 아닌 타인의 욕망을 모방하는 ‘모방 욕망’에서 비롯되며, 이러한 모방적 경쟁이 초래한 공동체의 해체 위기를 무고한 희생양을 집단적으로 배격·살해함으로써 일시적으로 봉합해 왔다고 폭로한다. 한편, 무신정변과 선·교 대립이라는 혼란기 속에서 출가한 지눌은 당시 불교계가 세속적 명리라는 관념적 욕망에 사로잡혀 있음을 비판하며, 본래 청정한 마음을 단번에 깨닫는 ‘돈오(頓悟)’와 차별적 현실 속에서 자비행을 점진적으로 실천해 나가는 ‘점수(漸修)’를 제시하였다.\n두 사상가는 시대와 지역을 달리하지만, 인간의 파괴적 갈등이 허구적·관념적 욕망에서 기인한다는 점을 간파하고 지식만을 위한 지식에 머물지 않고 현실의 삶을 정화하고자 하는 ‘규범적 책임성’을 공유한다는 점에서 깊은 유사성을 지닌다. 지라르가 모방 욕망의 작동 기제와 희생양 메커니즘의 허구성을 폭로하는 데 주력했다면, 지눌은 내면을 비추는 회광반조(廻光返照)의 돈오와 차별지(差別智)에 입각한 점수를 통해 관념적 욕망을 극복하는 실천적 수행 체계를 제공한다. 이러한 비교는 무한한 모방 경쟁과 집단적 희생양 만들기가 만연한 현대 사회의 갈등을 해소하고, 실천적 윤리와 내면적 성찰을 회복하는 데 중요한 통찰을 제시한다.",
+      "abstract_en": "This article investigates René Girard’s scapegoat theory and Bojo Jinul’s theory of sudden enlightenment and gradual cultivation (頓悟漸修論) from a comparative religious perspective, aiming to diagnose the root causes of conflict and violence in contemporary society and suggest ways to overcome them on the basis of normative responsibility. Girard reveals that human conflict stems from \"mimetic desire\"—desiring what the other desires rather than basic biological needs—which escalates into mimetic rivalry and crisis, traditionally resolved by persecuting an innocent scapegoat. On the other hand, Jinul, who lived during the political turmoil of the military regime and intense sectarian strife between Seon and Gyo in Goryeo Dynasty, criticized Buddhist monks entangled in worldly fame and conceptual desires. In response, he emphasized \"sudden enlightenment\" (頓悟), which realizes the intrinsically pure mind, followed by \"gradual cultivation\" (漸修), which manifests compassionate bodhisattva actions in the differentiated world.\nDespite vast differences in historical and cultural backgrounds, both thinkers share a profound insight: human chaos and destructive violence originate from fictitious and conceptual desires. Furthermore, both embody a strong sense of \"normative responsibility,\" seeking not merely theoretical knowledge but practical transformation to heal suffering communities. While Girard exposes the illusion and danger of the mimetic mechanism and the scapegoat apparatus, Jinul provides a structured soteriological praxis to transcend conceptual desires through inner reflection (廻光返照) and gradual cultivation grounded in differentiating wisdom (差別智). This comparative study suggests meaningful ethical and spiritual insights for transcending mimetic competition and collective victim mechanisms in the modern world.",
+      "journal_name": "보조사상",
+      "year": "2026",
+      "volume": "",
+      "issue": "76",
+      "start_page": "39",
+      "end_page": "65",
+      "doi": "10.22859/bojoss.2026..76.002",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003416229",
+      "keywords_kr": [
+        "René Girard",
+        "보조 지눌",
+        "르네 지라르",
+        "돈오점수",
+        "모방 욕망",
+        "희생양 이론",
+        "규범적 책임성",
+        "차별지",
+        "비교종교학"
+      ],
+      "keywords_en": [
+        "Bojo Jinul",
+        "sudden enlightenment and gradual cultivation",
+        "mimetic desire",
+        "scapegoat theory",
+        "normative responsibility",
+        "differentiating wisdom",
+        "comparative religion"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "보조사상연구원",
+      "kci_year": "2026",
+      "kci_volume": "",
+      "kci_issue": "76"
     }
   ]
 }
