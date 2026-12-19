@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -109,17 +109,17 @@
     "보조사상": {
       "riss": 731,
       "riss_dups": 11,
-      "kci": 659,
+      "kci": 664,
       "kci_links": 10,
       "paired": 654,
-      "kci_only": 5,
+      "kci_only": 10,
       "scheme": "i2v",
       "held": 0,
       "bad_publishers": [],
       "comparable": 644,
       "comparable_matched": 641,
       "match_rate": 0.995,
-      "new": 2
+      "new": 5
     },
     "불교문예연구": {
       "riss": 307,
