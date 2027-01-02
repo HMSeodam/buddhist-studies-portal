@@ -1,0 +1,86 @@
+name: RISS 접속 진단
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      HOME_URL: https://www.riss.kr/
+      JOURNAL_URL: https://www.riss.kr/search/detail/DetailView.do?p_mat_type=3a11008f85f7c51d&control_no=ac622b8ba4ebe87affe0bdc3ef48d419
+    steps:
+      - name: RISS 첫 화면과 불교와 사회 접속 확인
+        shell: bash
+        run: |
+          set -eu
+          echo '### RISS 접속 진단 (초)' >> "$GITHUB_STEP_SUMMARY"
+          for page in HOME JOURNAL; do
+            if [[ "$page" == HOME ]]; then url="$HOME_URL"; else url="$JOURNAL_URL"; sleep 5; fi
+            rc=0
+            stats=$(curl --silent --show-error --location --max-redirs 5 --proto '=https' \
+              --connect-timeout 12 --max-time 35 --output /dev/null \
+              --write-out '%{http_code} DNS=%{time_namelookup} TCP=%{time_connect} TLS=%{time_appconnect} TTFB=%{time_starttransfer} Total=%{time_total} redirects=%{num_redirects} bytes=%{size_download}' \
+              "$url") || rc=$?
+            echo "- $page curl=$rc HTTP=$stats" | tee -a "$GITHUB_STEP_SUMMARY"
+            code=${stats%% *}
+            if [[ "$code" == 403 || "$code" == 429 || "$code" == 401 ]]; then
+              echo "- 접근 거절 또는 요청 제한 응답으로 중지합니다." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            if [[ "$page" == JOURNAL && ( "$rc" != 0 || "$code" != 200 ) ]]; then
+              echo "- 학술지 HTTP 요청 실패. 브라우저 검사를 생략합니다." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Chrome에서 실제 연도와 권호 확인
+        shell: bash
+        run: |
+          python -m pip install --quiet selenium==4.55.0
+          python -u - <<'PY'
+          import os, re, time
+          from selenium import webdriver
+          from selenium.webdriver.common.by import By
+          from selenium.webdriver.support.ui import WebDriverWait
+          from selenium.common.exceptions import TimeoutException
+          def report(msg):
+              print(msg)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  print("- " + msg, file=f)
+          def issues(d):
+              return d.find_elements(By.CSS_SELECTOR, 'a[href*="v_control_no="],a[onclick*="v_control_no="]')
+          def years(d):
+              return [a for a in d.find_elements(By.TAG_NAME, "a")
+                      if re.match(r'^(19|20)\d{2}(?:\s*\(\d+\))?$', a.text.strip()) and a.is_displayed()]
+          options = webdriver.ChromeOptions()
+          options.add_argument("--headless=new")
+          options.add_argument("--window-size=1280,900")
+          options.page_load_strategy = "eager"
+          report("Chrome 시작")
+          with webdriver.Chrome(options=options) as d:
+              report("Chrome " + d.capabilities["browserVersion"] + " / driver " +
+                     d.capabilities.get("chrome", {}).get("chromedriverVersion", "?").split()[0])
+              d.set_page_load_timeout(45)
+              phase = "학술지 페이지 열기"
+              try:
+                  time.sleep(5)
+                  d.get(os.environ["JOURNAL_URL"])
+                  report("학술지 문서 로드 완료 (eager)")
+                  phase = "학술지 제목·연도 목록 확인"
+                  wait = WebDriverWait(d, 18, poll_frequency=2)
+                  wait.until(lambda b: "불교와사회" in re.sub(r"\s+", "", b.title))
+                  wait.until(lambda b: issues(b) or years(b))
+                  if not issues(d):
+                      year = years(d)[0]
+                      report("연도 선택 " + year.text.strip()[:4])
+                      phase = "연도 클릭 후 권호 링크 확인"
+                      year.click()
+                  links = wait.until(issues)
+                  report(f"권호 링크 {len(links)}개 확인. 논문 데이터는 변경하지 않았습니다.")
+              except Exception as exc:
+                  report(f"실패 단계 {phase} / {type(exc).__name__}")
+                  raise
+          PY
