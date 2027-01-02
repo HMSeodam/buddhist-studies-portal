@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "종학연구",
-    "last_updated": "2026-07-10"
+    "last_updated": "2027-01-02"
   },
   "articles": [
     {
@@ -3568,6 +3568,274 @@
         "KCI"
       ],
       "riss_id": "f43538a87569e2a4e9810257f7042666"
+    },
+    {
+      "article_id": "ART003431536",
+      "id": "ART003431536",
+      "kci_id": "ART003431536",
+      "title_kr": "운서주굉(雲棲袾宏)의 섭심(攝心) 연구 - 염불과 간화선의 입문 요체를 중심으로 -",
+      "title_en": "A Study of Yunqi Zhuhong's Shexin (攝心) : Focusing on the Essential Entry into Nianfo (念佛) and Kanhua Chan (看話禪)",
+      "authors": [
+        {
+          "name": "선림스님",
+          "affiliation": "홍근하",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "명말(明末)에는 선지식이 드물어지고 공안과 기연을 흉내 내는 폐단이 만연한 가운데, 재가 제자들은 공부에 처음 착수하는 방법을 구했다. 그러나 ‘착수할 곳이 없는 곳이 바로 착수할 곳’이라는 선종의 가르침은 초심자가 수용하기 어려웠다. 이때 운서주굉(雲棲袾宏)은 섭심(攝心)을 입문의 요체로 제시했다. 섭심은 경론과 천태 지관, 좌선의에서 수행의 기초였지만, 신회․임제․대혜의 어록에서는 고요함에 머무는 좌선을 비판하는 말이었다. 주굉은 경론에 근거하여 섭심을 염불․지관․참선에 공통된 입문으로 삼았다. 명호를 억념하는 좁은 뜻의 섭념은 망념을 누르는 지(止)․정(定)의 공부였으나, 주굉은 이를 구경으로 삼지 않고 지관의 균등을 말하면서 영가의 ‘성성위정 적적위조(惺惺爲正 寂寂爲助)’에 따라 깨어있음을 주로 삼아 닦게 했으며, 염불에서는 체구(體究)로, 간화선에서는 참된 의정을 일으키는 참구(參究)로 이어지게 했다. 주굉의 섭심은 고요함을 구경으로 삼지 않은 점에서 대혜 이래 간화선의 뜻을 이었고, 섭심을 경론에 근거한 입문의 차례로 세우고 정토와 결합한 점에서 명말의 조건에 맞춘 변용이었다.",
+      "abstract_en": "In the late Ming, as authentic Chan masters grew scarce and harmful imitation of gong'an (公案) and encounter dialogues prevailed, lay disciples asked how to begin practice. However, the Chan saying “where there is no place to begin is the very place to begin” was difficult for beginners to accept. Yunqi Zhuhong (雲棲袾宏) presented shexin (攝心, collecting the mind) as the essential entry. Shexin was foundational in sutras, treatises, Tiantai calming-and-contemplation, and meditation manuals, but Shenhui, Linji, and Dahui's records used it to criticize seated meditation abiding in stillness. Grounding it in sutras and treatises, Zhuhong made it the common entry into nianfo, calming-and-contemplation, and Chan. Narrowly, shenian (攝念), recollecting the Buddha's name, was calming (止) and concentration (定) subduing deluded thoughts, yet he did not deem it ultimate. Stressing balanced calming and contemplation, he had practitioners cultivate it by Yongjia's “wakefulness as primary, stillness as auxiliary (惺惺爲正 寂寂爲助),” leading to tijiu (體究, reflective investigation) in nianfo and canjiu (參究, meditative inquiry) arousing genuine doubt in kanhua Chan. Zhuhong preserved the intent of kanhua Chan since Dahui by not taking stillness as ultimate, while adapting shexin to late-Ming conditions as a scripture-based, graded entry integrated with Pure Land.",
+      "journal_name": "종학연구",
+      "year": "2026",
+      "volume": "17",
+      "issue": "",
+      "start_page": "5",
+      "end_page": "38",
+      "doi": "10.23222/jjos.2026.17..5",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431536",
+      "keywords_kr": [
+        "운서주굉(雲棲袾宏)",
+        "섭심(攝心)",
+        "체구(體究)",
+        "참구(參究)",
+        "성적(惺寂)"
+      ],
+      "keywords_en": [
+        "Yunqi Zhuhong",
+        "Shexin (collecting the mind)",
+        "Tijiu",
+        "Canjiu",
+        "Xingji (wakefulness and stillness)"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "종학연구소",
+      "kci_year": "2026",
+      "kci_volume": "17",
+      "kci_issue": "",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003431540",
+      "id": "ART003431540",
+      "kci_id": "ART003431540",
+      "title_kr": "초기불교 수행과 정신건강의 미래",
+      "title_en": "Early Buddhist Practice and The Future of Mental Health",
+      "authors": [
+        {
+          "name": "김재성",
+          "affiliation": "능인대학원대학교",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 연구는 인공지능(AI)과 초연결 기술의 급격한 발전 및 감염병 대유행 등으로 현대인의 정신적 고통과 주의력 파편화가 심화되는 위기 속에서, 불교의 고전적 수행론과 현대 과학의 연구 성과를 통합하여 미래지향적인 정신건강 패러다임을 정립하고자 한다. 이를 위해 초기불교 교학, 지난 55년간(1966~2021년)의 마음챙김 계량서지학 데이터, 자비과학(Compassion Science)의 신경생물학, 현대 한국의 테라와다 수행 지형, 그리고 AI 시대의 행복론을 통섭적으로 분석하였다.\n연구 결과는 크게 네 가지 차원에서 도출되었다. 첫째, 초기경전인 「병 경」과 「나꿀라삐따 경」의 “몸은 병들었어도 마음은 병들지 않게 하라”는 치유적 명제를 바탕으로, 무명․갈애․삼독에서 비롯되는 삼단계 고통(고고․괴고․행고)의 구조를 분석하고, 이를 정화하는 오정심관과 사마타․위빠사나 지관겸수(止觀兼修)의 메커니즘을 규명하였다. 둘째, Web of Science(WoS) 코어 컬렉션에 수록된 16,581편의 문헌을 계량서지학적으로 분석한 결과, 마음챙김 연구가 종교적 맥락에서 탈피하여 심리학(47.0%)과 정신의학(20.8%) 등 임상의학 분야로 성공적으로 이식되었으며, MBSR․MBCT 등 3세대 인지행동치료의 임상적 효과와 디폴트 모드 네트워크(DMN) 억제 및 신경가소성 기전이 입증되었음을 확인하였다. 셋째, 자비과학의 관점에서 옥시토신, 미주신경(다미주 이론), 뇌 보상 회로를 통해 공감적 고통(소진)과 차별화되는 자비의 생물학적 수호 기전을 밝히고, 현대 자비 기반 개입 프로그램(CBCT, CCT, SCT, MSC)이 심리적 안녕감을 증진함을 고찰하였다. 넷째, 지난 30여 년 간 한국 사회에 수용된 마하시․파욱․고엔카․쉐우민 등 테라와다 수행 현황을 조망하고, AI를 경전 교차 검증과 생체 피드백(HRV, EEG)을 돕는‘디지털 선지식’으로 활용하되, 주관적 체험(Qualia)과 깨달음은 기계에 위임할 수 없는 인간 고유의 수행 영역임을 논증하였다. \n결론적으로 본 연구는 미래 정신건강 패러다임의 확립을 위해 ① 불교의 정밀한 번뇌론․수행론과 신경과학․임상심리학의 통섭적 모델 구축, ② 수행의 세속적 상업화(McMindfulness)를 경계한 계․자비․지혜의 윤리성 복원, ③ 디지털 도구의 지혜로운 활용과 주체적 수행 공동체(Saṅgha) 실천의 조화를 핵심 과제로 제언한다.",
+      "abstract_en": "Amid deepening mental suffering and attentional fragmentation caused by the rapid advancement of artificial intelligence (AI), hyper- connected technologies, and global pandemics, this study seeks to establish a future-oriented paradigm for mental health by integrating classical Buddhist theories of practice with contemporary scientific research. To achieve this, the study conducts an interdisciplinary analysis encompassing early Buddhist doctrines, 55 years of bibliometric data on mindfulness (1966-2021), the neurobiology of compassion science, the landscape of Theravāda practice in modern Korea, and theories of happiness in the age of AI.\nThe findings are derived across four primary dimensions. First, grounded in the therapeutic proposition from early discourses such as the Roga-suttaand Nakulapita-sutta―“Though the body is afflicted, let the mind remain unafflicted”―the study analyzes the three-tiered structure of suffering (dukkha-dukkhatā, vipariṇāma-dukkhatā, and saṅkhāra- dukkhatā) rooted in ignorance, craving, and the three poisons, while elucidating the purification mechanisms of the Five Contemplations for Settling the Mind (Pañca-citta-samādhi) and the integrated practice of samathaand vipassanā. Second, a bibliometric analysis of 16,581 publications indexed in the Web of Science (WoS) Core Collection reveals that mindfulness research has decoupled from its traditional religious context and successfully transitioned into clinical sciences―primarily psychology (47.0%) and psychiatry (20.8%)―demonstrating the clinical efficacy of third-wave cognitive behavioral therapies (such as MBSR and MBCT) as well as mechanisms of Default Mode Network (DMN) suppression and neuroplasticity. Third, from the perspective of compassion science, the study examines the biological protective mechanisms of compassion―mediated by oxytocin, the vagus nerve (Polyvagal Theory), and brain reward circuits―that distinguish it from empathic distress (burnout), and reviews how contemporary compassion- based interventions (CBCT, CCT, SCT, and MSC) enhance psychological well-being. Fourth, surveying the 30-year reception of Theravāda traditions (Mahasi, Pa-Auk, Goenka, and Shwe Oo Min) in South Korea, the study argues that while AI can serve as a “digital kalyāṇamitta” (spiritual friend) assisting with scriptural cross-referencing and real-time biofeedback (HRV, EEG), subjective experiential truth (qualia) and awakening remain non-delegable domains unique to human practitioners.\nIn conclusion, to establish a robust future mental health paradigm, this study proposes three core tasks: (1) building a consilient academic model that integrates Buddhism's precise theories of mental defilements and practice with quantitative validation from neuroscience and clinical psychology; (2) restoring the ethical and soteriological foundations of morality (sīla), compassion (karuṇā), and wisdom (paññā) to guard against secular commercialization (“McMindfulness”); and (3) harmonizing the wise utilization of digital tools with autonomous practice within a living spiritual community (Saṅgha).",
+      "journal_name": "종학연구",
+      "year": "2026",
+      "volume": "17",
+      "issue": "",
+      "start_page": "39",
+      "end_page": "77",
+      "doi": "10.23222/jjos.2026.17..39",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431540",
+      "keywords_kr": [
+        "수행",
+        "정신건강",
+        "초기불교",
+        "마음챙김",
+        "자비과학"
+      ],
+      "keywords_en": [
+        "Buddhist Practice",
+        "Mental Health",
+        "Early Buddhism",
+        "Mindfulness",
+        "Compassion Science."
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "종학연구소",
+      "kci_year": "2026",
+      "kci_volume": "17",
+      "kci_issue": "",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003431538",
+      "id": "ART003431538",
+      "kci_id": "ART003431538",
+      "title_kr": "조선후기 선교겸수(禪敎兼修) 전통과 승가교육의 현대적 의의 - 이력과정(履歷課程)의 성립과 체계를 중심으로 -",
+      "title_en": "The Tradition of Seon-gyo gyeomsu (禪敎兼修) in the Late Joseon Dynasty and the Contemporary Significance of Saṃgha Education:  Focusing on the Formation and Structure of the Iryeok Curriculum (履歷課程)",
+      "authors": [
+        {
+          "name": "이진영",
+          "affiliation": "선명상상담연구원",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본 논문은 조선후기 선교겸수(禪敎兼修) 전통의 전개 양상과 승가 교육제도인 강원(講院) 이력과정(履歷課程)의 성립 및 체계를 고찰하고, 이것이 현대 승가교육으로 계승되는 양상과 그 현대적 의의를 밝힌 연구이다.\n조선후기 불교계는 벽송 지엄으로부터 부용 영관을 거쳐 청허 휴정의 청허계와 부휴 선수의 부휴계 두 법맥을 아우르며 간화선 수행을 근간으로 삼으면서도 교학을 소홀히 하지 않는 선교겸수의 전통을 지향하였다. 이러한 시대적 풍토는 승려 교육제도인 이력과정에 영향을 주어 사미과, 사집과, 사교과, 대교과로 이어지는 체계적인 교육 과정을 형성하였으며, 불전 간행과 함께 전국적으로 확산․정착되었다.\n『조선불교통사』에 기록된 이력과정의 구성을 보면, 사집과에는 선(禪)과 교(敎)의 가르침을 종합하고 정리한 『도서』․『절요』와 간화선을 다룬 『선요』․『서장』이 함께 편성되어 있고, 대교과에도 『화엄경』과 선문헌이 함께 놓여 있어, 선교겸수 지향이 반영된 것으로 보인다.\n이러한 이력과정은 오늘날 대한불교조계종의 ‘사찰승가대학 표준교육과정’ 속에서 ‘한문불전강독’이라는 독립된 교과목군으로 재편되어 전승되고 있다. 또한 승가대학에서의 폭넓은 기초 학습과 승가대학원에서의 전문 연구라는 이중 구조를 통해 현대적으로 발전하고 있다. \n이상의 고찰을 바탕으로 본고는 이력과정과 선교겸수 전통의 현대적 의의를, 삼학(三學)을 아우르는 통합적 교육모델, 불교명상 문화에 대한 시사, 지식과 수행 경험의 제도적 전승 구조, 교(敎)와 선(禪) 및 이론과 실천의 상보적 통합이 지니는 미래적 가능성이라는 네 측면에서 제시하였다.",
+      "abstract_en": "This study examines the development of the Seon-gyo gyeomsu (禪敎兼修, combined practice of Seon and doctrinal study) tradition in the late Joseon Dynasty. It also examines the formation and structure of the Iryeok curriculum (履歷課程) of the Gangwon (講院, monastic seminaries), and clarifies how this curriculum has been carried into contemporary saṃgha education and what significance it holds today.\nThe Buddhist community of late Joseon, encompassing both the Cheongheo lineage of Cheongheo Hyujeong and the Buhyu lineage of Buhyu Seonsu, which descended from Byeoksong Jieom through Buyong Yeonggwan, took Ganhwa Seon (看話禪) practice as its foundation while never neglecting doctrinal study. This intellectual climate influenced the Iryeok curriculum, the educational system for monks, and shaped a systematic course of study running through the Sami (沙彌), Sajip (四集), Sagyo (四敎), and Daegyo (大敎) courses. Together with the printing of Buddhist texts, this curriculum spread and became established nationwide.\nIn the curriculum recorded in the Joseon bulgyo tongsa (朝鮮佛敎通史), the Sajip course pairs the Dosu (都序) and Jeolyo (節要), which set out the unity of Seon and doctrine, with the Seonyo (禪要) and Seojang (書狀), which deal with Ganhwa Seon. The Daegyo course likewise places the Avataṃsaka Sūtra alongside Seon texts. This composition appears to reflect a Seon-gyo gyeomsu orientation. \nToday, the Iryeok curriculum survives in the Jogye Order’s “Standard Curriculum of the Temple Saṃgha Colleges” as a distinct group of courses titled “Readings in Classical Chinese Buddhist Texts”. Contemporary saṃgha education is also developing through a two-tier structure: broad foundational study at the saṃgha colleges and specialized research at the saṃgha graduate schools.\nOn this basis, the study identifies four aspects of the contemporary significance of the Iryeok curriculum and the Seon-gyo gyeomsu tradition. These are (1) an integrated educational model encompassing the threefold training (三學); (2) implications for contemporary Buddhist meditation culture; (3) an institutionalized structure for transmitting knowledge and practice experience; and (4) the future-oriented potential of integrating doctrine and Seon, and theory and practice, in a complementary relationship.",
+      "journal_name": "종학연구",
+      "year": "2026",
+      "volume": "17",
+      "issue": "",
+      "start_page": "79",
+      "end_page": "115",
+      "doi": "10.23222/jjos.2026.17..79",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431538",
+      "keywords_kr": [],
+      "keywords_en": [],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "종학연구소",
+      "kci_year": "2026",
+      "kci_volume": "17",
+      "kci_issue": "",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003431539",
+      "id": "ART003431539",
+      "kci_id": "ART003431539",
+      "title_kr": "문화에서 마음으로, 마음에서 세계로 - 훈습과 법계연기로 본 불교문화의 계승과 수행공동체 -",
+      "title_en": "From Culture to Mind, from Mind to World:  Rethinking Buddhist Cultural Transmission and Communities of Practice through Yogācāra and Huayan",
+      "authors": [
+        {
+          "name": "안유숙",
+          "affiliation": "무량수원",
+          "order": "1"
+        }
+      ],
+      "abstract_kr": "본고는 ‘문화는 어떻게 마음이 되는가’와 ‘마음은 어떻게 세계가 되는가’라는 두 물음으로 불교문화의 계승과 수행공동체의 의미를 수행문화론의 관점에서 고찰한다. \n문화는 어떻게 마음이 되는가에 대해 유식의 훈습론으로 분석한다. 문화는 상․명․분별에 언설을 시설하는 희론의 습기로 마음에 배어들고, 들은 가르침은 여리작의(如理作意)를 통해 의언(意言)으로 현현하여 수행의 소연이 된다. 수행은 상과 명을 제거하는 것이 아니라 그것을 실재로 취하는 분별을 전환하는 것이며, 이 전환은 전의(轉依)를 지향한다. 따라서 독송․의례․예술은 세간의 문화 형식이지만 정법을 담고 여리작의될 때 정문훈습의 통로가 되며, 무엇을 마음에 머물게 할지를 공동체가 정하고 익혀 가는 수행문화의 형식이다. \n마음은 어떻게 세계가 되는가에 대해 공상종자론과 화엄의 법계연기론으로 접근한다. 상즉상입과 인드라망의 관점에서 수행공동체는 구성원 각자가 고유성을 유지하면서도 서로의 조건이 되는 상호포섭적 관계로 이해되며, 성기․장엄․회향의 관점에서는 공동체 안에서 이룬 수행의 결실이 세계에 드러나 일체중생에게 회향되는 구조가 확인된다. 이로써 불교문화의 계승은 과거 형식의 보존이 아니라, 훈습된 것을 전환하고 장엄으로 드러내어 회향함으로써 새로운 훈습의 조건으로 돌려놓는 순환으로 재규정된다.",
+      "abstract_en": "This paper examines the transmission of Buddhist culture and the significance of communities of Buddhist practice through two interrelated questions: “How does culture become mind?” and “How does mind become the world?”\nDrawing on the Yogācāra theory of perfuming (vāsanā), the first part explores how culture permeates the mind through the habitual imprints of conceptual proliferation. Through proper attention (yoniśomanaskāra), the teachings one hears manifest as mental discourse (manojalpa) and become objects of contemplation. Buddhist practice seeks to transform the tendency to reify appearances and names, ultimately leading to the transformation of the basis (āśrayaparāvṛtti). Recitation, ritual, and art can thus become vehicles for the perfuming of the mind through hearing the true Dharma.\nThe second part draws on the Yogācāra theory of shared seeds (共相種子) and the Huayan doctrine of the dependent origination of the dharmadhātu. From the perspective of mutual identity and interpenetration and the metaphor of Indra’s net, a Buddhist practice community can be understood as a web of mutual inclusion in which individuals remain distinct yet condition one another. The Huayan concepts of nature origination (性起), adornment (莊嚴), and dedication of merit (廻向) illuminate how the fruits of practice within a community manifest in the world and are dedicated to the benefit of all sentient beings. The transmission of Buddhist culture thus emerges as a dynamic cycle in which the transformation of habitual imprints, the adornment of the world, and the dedication of merit generate new conditions for perfuming.",
+      "journal_name": "종학연구",
+      "year": "2026",
+      "volume": "17",
+      "issue": "",
+      "start_page": "117",
+      "end_page": "148",
+      "doi": "10.23222/jjos.2026.17..117",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431539",
+      "keywords_kr": [
+        "perfuming (vāsanā)",
+        "dependent origination of the dharmadhātu",
+        "훈습(熏習)",
+        "상즉상입(相卽相入)",
+        "법계연기",
+        "회향(廻向)",
+        "수행문화"
+      ],
+      "keywords_en": [
+        "mutual identity and mutual interpenetration",
+        "dedication of merit",
+        "culture of Buddhist practice"
+      ],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "종학연구소",
+      "kci_year": "2026",
+      "kci_volume": "17",
+      "kci_issue": "",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003431541",
+      "id": "ART003431541",
+      "kci_id": "ART003431541",
+      "title_kr": "정문정안(頂門正眼)의 의미 층위와 개념 규정 - 중국 선적(禪籍)의 용례와 한국의 수용을 중심으로 -",
+      "title_en": "The Semantic Layers and Conceptual Definition of Jeongmunjeongan (頂門正眼):  Evidence from Chinese Seon Literature and Its Reception in Korea",
+      "authors": [
+        {
+          "name": "서성숙",
+          "affiliation": "동국대학교",
+          "order": "1"
+        },
+        {
+          "name": "정도스님",
+          "affiliation": "서왕모",
+          "order": "2"
+        }
+      ],
+      "abstract_kr": "본고는 정문정안(頂門正眼)의 개념을 선적(禪籍)의 실제 용례를 통해 규정하였다. ‘스승의 안목’과 ‘깨달음의 눈’이라는 두 의미를 연구 가설로 세우고, 대정장(大正藏)․만속장(卍續藏)․가흥장(嘉興藏)의 중국 측 용례 156건을 자생 용례 114건과 인용 용례 42건으로 나누어 검토하였다. 당(唐)․오대(五代)와 북송의 용례는 없고, 자생 용례는 남송 18건, 원 13건, 명 13건, 청 70건이다. 건수는 청대에 가장 많으나 현존 어록의 양에 견주면 사용의 밀도는 송(宋)․원대(元代)가 더 높다. 자생 용례에서는 ‘깨달음의 눈’이 69건으로 과반을 차지하고 ‘스승의 안목’은 10건이다. 깨달음의 눈은 분별을 여의고 허망을 타파하여 실상을 보는 눈이며, 스승의 안목은 그 눈이 타자의 견처를 판별하고 인가하는 기용(機用)으로 발현된 것이다. 깨달음의 눈이 우세한 현상은 정문안(頂門眼)에서도 같으므로, ‘正’은 새로운 의미를 부여했다기보다 정수리의 눈이라는 형상에 내포된 ‘바르게 봄’의 규범성을 명시한 요소로 이해된다. 한국 선적의 용례는 이 어형을 수용한 사례로 다루었다. 이를 바탕으로 사전 편찬에서 정문정안을 정문안 계열의 독립 표제어로 수록할 것을 제안하였다.",
+      "abstract_en": "This study defines jeongmunjeongan (頂門正眼) through its usage in Chinese Seon literature. Positing “the master’s discerning eye” and “the eye of awakening” as research hypotheses, it analyzes 156 attestations from the Taishō Tripiṭaka, Manji Supplementary Canon, and Jiaxing Canon (114 independent occurrences and 42 quotations). No attestations appear before the Southern Song; while total occurrences peaked in the Qing, relative frequency was highest during the Song and Yuan periods. Among the 114 independent occurrences, 69 signify “the eye of awakening”―the capacity to transcend discriminative thought, dispel delusion, and perceive reality as it is―whereas 10 denote “the master’s discerning eye,” which discerns and authenticates others’ spiritual insight. Moreover, the predominance of “the eye of awakening” in jeongmunan (頂門眼) indicates that jeong (正) makes explicit the normative sense of “seeing correctly” implicit in the original term. Finally, Korean Seon literature illustrates the reception of this form. Accordingly, this study proposes establishing jeongmunjeongan as an independent dictionary headword within the jeongmunan lexical family.",
+      "journal_name": "종학연구",
+      "year": "2026",
+      "volume": "17",
+      "issue": "",
+      "start_page": "149",
+      "end_page": "199",
+      "doi": "10.23222/jjos.2026.17..149",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431541",
+      "keywords_kr": [],
+      "keywords_en": [],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "종학연구소",
+      "kci_year": "2026",
+      "kci_volume": "17",
+      "kci_issue": "",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
+    },
+    {
+      "article_id": "ART003431537",
+      "id": "ART003431537",
+      "kci_id": "ART003431537",
+      "title_kr": "구산선사의 『나인마운틴스(Nine Mountains)』에 나타난 간화선 수행 체계 연구 - 존재중심 명상코칭 모델의 제안을 중심으로-",
+      "title_en": "A Study on the Ganhwa Seon Practice System in Ku San’s Nine Mountains:  Focusing on the Proposal of a Being-Centered Meditation Coaching Model",
+      "authors": [
+        {
+          "name": "차소영",
+          "affiliation": "동국대학교",
+          "order": "1"
+        },
+        {
+          "name": "정도스님",
+          "affiliation": "서왕모",
+          "order": "2"
+        }
+      ],
+      "abstract_kr": "명상에 관련한 용어로 ‘젠(Zen)’은 이미 널리 알려졌지만 한국의 선(Seon)은 아직 낯설다는 문제의식에서, 본 연구는 시작되었다. 구산수련(九山秀蓮) 선사의 영역 법문집 『Nine Mountains』(1976/1982)를 통해 한국 선이 서구 수행자에게 전해진 내용과 방식을 간화선(看話禪) 수행 체계를 중심으로 살펴보고, 이를 코칭의 틀과 연결하여 ‘존재 중심 명상코칭 모델’을 제안하였다. 이 책은 초심자를 위한 입문 법문(제1부), 재가자를 위한 일상 실천 규범인 칠바라밀(제2부), 전업 수행자를 위한 안거 법어(제3부)라는 3단계 구조를 갖추고 있다. 또한 거짓 나(False-I)의 한계 규명과 참나(True-I)·큰 나(Great-I)의 자각, 삼대심(三大心)과 ‘이뭣고’ 화두 참구는 생각과의 동일시를 되묻는다는 점에서 탈중심화 논의와 접점이 있으나, 관찰하는 자리마저 되묻는다는 점과 견성(見性)이라는 목적에서 구별된다. 이를 코칭의 4A 모델과 결합하여 2단계 코칭 대화 프로세스, 정렬·행동의 연결 절차, 칠바라밀을 응용한 주간 실천 프로토콜을 제안하였다. 본 연구는 문헌에 기반한 개념적 연구이며, 모델의 경험적 검증은 후속 과제로 남긴다.",
+      "abstract_en": "Although “Zen” is familiar in the West, Korean “Seon” remains little known under its own name. This study examines Nine Mountains (1976/1982), an English collection of Dharma lectures by Master Ku San of Songgwangsa, translated by Western monks at the monastery, and asks how the Ganhwa Seon practice system presented there can inform a contemporary coaching model. The study finds three things. First, the book is organized in three stages: introductory dialogues for beginners (Part 1), the Seven Paramitas as a weekly practice for lay practitioners (Part 2), and formal Dharma discourses for full-time meditators (Part 3). Second, the distinction between the ‘False-I’ and the ‘True-I/Great-I’, the Three Great Minds, and the hwadu ‘What is it?’ share with decentering the questioning of identification with one's thoughts, yet differ in that they leave no fixed observing position and aim at seeing one's nature. Third, combining these principles with the 4A coaching model (Aware, Accept, Align, Action), this study proposes a two-stage coaching dialogue, a procedure linking inquiry to values and action, and a weekly Seven Paramitas protocol, which together form a Being-centered Meditation Coaching model. As a conceptual and textual study, it leaves empirical validation to future research.",
+      "journal_name": "종학연구",
+      "year": "2026",
+      "volume": "17",
+      "issue": "",
+      "start_page": "201",
+      "end_page": "234",
+      "doi": "10.23222/jjos.2026.17..201",
+      "riss_url": "",
+      "kci_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003431537",
+      "keywords_kr": [],
+      "keywords_en": [],
+      "ai_keywords": [],
+      "source": "KCI",
+      "publisher": "종학연구소",
+      "kci_year": "2026",
+      "kci_volume": "17",
+      "kci_issue": "",
+      "sources": [
+        "KCI"
+      ],
+      "riss_id": ""
     }
   ]
 }

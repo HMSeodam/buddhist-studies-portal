@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "journals": {
     "IJBTC": {
       "riss": 420,
@@ -34,17 +34,17 @@
     "대각사상": {
       "riss": 415,
       "riss_dups": 10,
-      "kci": 324,
+      "kci": 333,
       "kci_links": 0,
       "paired": 324,
-      "kci_only": 0,
+      "kci_only": 9,
       "scheme": "i2v",
       "held": 0,
       "bad_publishers": [],
       "comparable": 324,
       "comparable_matched": 324,
       "match_rate": 1.0,
-      "new": 0
+      "new": 9
     },
     "동아시아불교문화": {
       "riss": 1090,
@@ -364,32 +364,32 @@
     "종학연구": {
       "riss": 76,
       "riss_dups": 0,
-      "kci": 76,
+      "kci": 82,
       "kci_links": 0,
       "paired": 76,
-      "kci_only": 0,
+      "kci_only": 6,
       "scheme": "same",
       "held": 0,
       "bad_publishers": [],
       "comparable": 76,
       "comparable_matched": 76,
       "match_rate": 1.0,
-      "new": 0
+      "new": 6
     },
     "한국교수불자연합학회지": {
       "riss": 462,
       "riss_dups": 10,
-      "kci": 323,
+      "kci": 331,
       "kci_links": 10,
       "paired": 323,
-      "kci_only": 0,
+      "kci_only": 8,
       "scheme": "same",
       "held": 0,
       "bad_publishers": [],
       "comparable": 323,
       "comparable_matched": 323,
       "match_rate": 1.0,
-      "new": 0
+      "new": 8
     },
     "한국불교사연구": {
       "riss": 232,
