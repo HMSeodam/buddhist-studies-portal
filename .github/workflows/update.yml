@@ -199,6 +199,15 @@ jobs:
           DEPTH_ARG=""
           [ -n "${{ github.event.inputs.depth }}" ] && DEPTH_ARG="--depth ${{ github.event.inputs.depth }}"
 
+          # ── RISS 접속 사전 체크 (해외 IP 차단 시 4시간 헛돌기 방지) ──
+          CHECK_CODE=$(curl -sS -o /dev/null --connect-timeout 12 --max-time 15 -w '%{http_code}' 'https://www.riss.kr/' || true)
+          [ -z "$CHECK_CODE" ] && CHECK_CODE="000"
+          if [ "$CHECK_CODE" = "000" ]; then
+            echo "⚠ RISS 접속 불가(HTTP=$CHECK_CODE) — 이번 실행에서는 RISS만 건너뛰고 KCI·빌드·커밋으로 진행합니다." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "✅ RISS 사전 체크 통과 (HTTP=$CHECK_CODE) — 업데이트를 시작합니다."
+
           # 1차 시도 → 차단으로 미완료(종료코드 75)면 20분, 다시 40분 쉬었다가 '못 끝낸 학술지만' 재시도
           WAITS=(0 20 40)
           CODE=0
